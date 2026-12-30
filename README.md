@@ -23,7 +23,7 @@
 
 <!-- BENCHMARK_TABLE:START -->
 
-> **Live Snapshot**: `2026-12-30T02:18:14.802Z` · **19 active models** (10 video, 8 image, 1 audio) fetched directly from unauthenticated `GET https://modelhub.cc/api/pricing`.
+> **Live Snapshot**: `2026-12-30T02:57:02.996Z` · **19 active models** (10 video, 8 image, 1 audio) fetched directly from unauthenticated `GET https://modelhub.cc/api/pricing`.
 
 - **Lowest 5s Video Clip**: `seedance-2.6-flash` (480p) at **$0.10 / ¥0.60** (60 credits)
 - **Lowest 5s 720p HD Clip**: `seedance-2.0-mini` at **$0.125 / ¥0.75** (75 credits)

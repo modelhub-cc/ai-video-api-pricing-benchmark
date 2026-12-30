@@ -90,17 +90,57 @@ class TestFetchBenchmark(unittest.TestCase):
 
     def test_generate_video_svg_is_valid_self_contained_xml(self) -> None:
         bench = fetch_benchmark.build_benchmark(self.pricing, self.competitors)
-        svg = fetch_benchmark.generate_video_svg(bench)
+        # Full benchmark JSON retains kling-4.5-preview dynamically
+        self.assertIn("kling-4.5-preview", [m["slug"] for m in bench["video_models"]])
 
+        # Default SVG excludes kling-* for social-media publishing compliance
+        svg = fetch_benchmark.generate_video_svg(bench)
         root = ET.fromstring(svg)
         self.assertTrue(root.tag.endswith("svg"))
+        width = int(root.attrib["width"])
+        height = int(root.attrib["height"])
+        self.assertEqual(root.attrib["viewBox"], f"0 0 {width} {height}")
+        self.assertGreater(height, 200)
+
+        self.assertNotIn("kling", svg.lower())
+        self.assertNotIn("openai 兼容", svg.lower())
         self.assertIn("Seedance 2.6 Flash", svg)
-        self.assertIn("Kling 4.5 Preview", svg)
+        self.assertIn("HappyWan", svg)
+        self.assertIn("Seedance 2.6", svg)
+        self.assertIn("3 live video models", svg)
         self.assertIn("$0.10", svg)
         # No external fonts, stylesheets, or CDN URLs (xmlns is standard XML namespace)
         svg_without_xmlns = svg.replace("http://www.w3.org/2000/svg", "")
         self.assertNotIn("http://", svg_without_xmlns)
         self.assertNotIn("https://", svg_without_xmlns)
+
+        # Explicitly disabling exclusions includes Kling 4.5 Preview again
+        svg_all = fetch_benchmark.generate_video_svg(bench, exclude_prefixes=())
+        self.assertIn("Kling 4.5 Preview", svg_all)
+        self.assertIn("4 live video models", svg_all)
+
+    def test_committed_svg_excludes_kling_and_renders_live_models(self) -> None:
+        svg_path = REPO_ROOT / "assets" / "video-pricing-chart.svg"
+        svg = svg_path.read_text(encoding="utf-8")
+        root = ET.fromstring(svg)
+        self.assertTrue(root.tag.endswith("svg"))
+        width = int(root.attrib["width"])
+        height = int(root.attrib["height"])
+        self.assertEqual(root.attrib["viewBox"], f"0 0 {width} {height}")
+        self.assertGreater(width, 600)
+        self.assertGreater(height, 400)
+
+        self.assertNotIn("kling", svg.lower())
+        self.assertNotIn("openai 兼容", svg.lower())
+        for expected_label in (
+            "Seedance 2.6 Flash",
+            "Seedance 2.0 Mini",
+            "HappyWan",
+            "HappyWan Prime",
+            "Seedance 2.6",
+            "$0.10",
+        ):
+            self.assertIn(expected_label, svg)
 
     def test_update_readme_markers_is_idempotent(self) -> None:
         bench = fetch_benchmark.build_benchmark(self.pricing, self.competitors)
