@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="762" viewBox="0 0 920 762" role="img" aria-label="ModelHub Live 5-Second AI Video API Pricing Benchmark">
+  <title>ModelHub Live 5-Second AI Video API Pricing Benchmark (USD &amp; CNY)</title>
+  <defs>
+    <style>
+      .title { font: 700 18px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #0f172a; }
+      .subtitle { font: 400 12px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #475569; }
+      .legend { font: 600 11.5px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #334155; }
+      .model-name { font: 600 12.5px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #0f172a; }
+      .model-meta { font: 400 10.5px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #64748b; }
+      .bar-val { font: 600 11px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #1e293b; }
+      .axis-lbl { font: 500 11px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #64748b; }
+      .footer { font: 400 11px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #475569; }
+    </style>
+  </defs>
+  <rect x="0.5" y="0.5" width="919" height="761" rx="12" fill="#ffffff" stroke="#d0d7de" />
+  <text x="24" y="34" class="title">Live 5-Second AI Video API Pricing (USD &amp; CNY)</text>
+  <text x="24" y="54" class="subtitle">10 live video models from GET modelhub.cc/api/pricing · Pay-as-you-go · 100 free starter credits · 100% auto-refund on failures</text>
+  <rect x="24" y="66" width="12" height="12" rx="3" fill="#0ea5e9" />
+  <text x="42" y="76" class="legend">480p Draft</text>
+  <rect x="144" y="66" width="12" height="12" rx="3" fill="#4f46e5" />
+  <text x="162" y="76" class="legend">720p HD</text>
+  <rect x="264" y="66" width="12" height="12" rx="3" fill="#0f766e" />
+  <text x="282" y="76" class="legend">1080p Full HD</text>
+  <text x="896" y="76" text-anchor="end" class="axis-lbl">Snapshot: 2026-12-30</text>
+  <line x1="195.0" y1="90" x2="195.0" y2="690" stroke="#cbd5e1" stroke-width="1" />
+  <text x="195.0" y="706" text-anchor="middle" class="axis-lbl">$0.00</text>
+  <line x1="309.0" y1="90" x2="309.0" y2="690" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="3 3" />
+  <text x="309.0" y="706" text-anchor="middle" class="axis-lbl">$0.30</text>
+  <line x1="423.0" y1="90" x2="423.0" y2="690" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="3 3" />
+  <text x="423.0" y="706" text-anchor="middle" class="axis-lbl">$0.60</text>
+  <line x1="537.0" y1="90" x2="537.0" y2="690" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="3 3" />
+  <text x="537.0" y="706" text-anchor="middle" class="axis-lbl">$0.90</text>
+  <line x1="651.0" y1="90" x2="651.0" y2="690" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="3 3" />
+  <text x="651.0" y="706" text-anchor="middle" class="axis-lbl">$1.20</text>
+  <line x1="765.0" y1="90" x2="765.0" y2="690" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="3 3" />
+  <text x="765.0" y="706" text-anchor="middle" class="axis-lbl">$1.50</text>
+  <text x="181" y="120.0" text-anchor="end" class="model-name">Seedance 2.6 Flash</text>
+  <text x="181" y="134.0" text-anchor="end" class="model-meta">4-30s · Free trial OK</text>
+  <rect x="195" y="98" width="38.0" height="14" rx="3" fill="#0ea5e9" />
+  <text x="239.0" y="108.5" class="bar-val">480p: $0.10 (¥0.60)</text>
+  <rect x="195" y="116" width="57.0" height="14" rx="3" fill="#4f46e5" />
+  <text x="258.0" y="126.5" class="bar-val">720p: $0.15 (¥0.90)</text>
+  <rect x="195" y="134" width="148.8" height="14" rx="3" fill="#0f766e" />
+  <text x="349.8" y="144.5" class="bar-val">1080p: $0.39 (¥2.35)</text>
+  <rect x="16" y="156" width="888" height="64" rx="6" fill="#f8fafc" />
+  <text x="181" y="184.0" text-anchor="end" class="model-name">Seedance 2.0 Mini</text>
+  <text x="181" y="198.0" text-anchor="end" class="model-meta">4-15s · Free trial OK</text>
+  <rect x="195" y="162" width="47.5" height="14" rx="3" fill="#0ea5e9" />
+  <text x="248.5" y="172.5" class="bar-val">480p: $0.125 (¥0.75)</text>
+  <rect x="195" y="180" width="47.5" height="14" rx="3" fill="#4f46e5" />
+  <text x="248.5" y="190.5" class="bar-val">720p: $0.125 (¥0.75)</text>
+  <rect x="195" y="198" width="123.5" height="14" rx="3" fill="#0f766e" />
+  <text x="324.5" y="208.5" class="bar-val">1080p: $0.325 (¥1.95)</text>
+  <text x="181" y="248.0" text-anchor="end" class="model-name">HappyWan</text>
+  <text x="181" y="262.0" text-anchor="end" class="model-meta">4-45s · Free trial OK</text>
+  <rect x="195" y="226" width="57.0" height="14" rx="3" fill="#0ea5e9" />
+  <text x="258.0" y="236.5" class="bar-val">480p: $0.15 (¥0.90)</text>
+  <rect x="195" y="244" width="88.7" height="14" rx="3" fill="#4f46e5" />
+  <text x="289.7" y="254.5" class="bar-val">720p: $0.23 (¥1.40)</text>
+  <rect x="195" y="262" width="205.8" height="14" rx="3" fill="#0f766e" />
+  <text x="406.8" y="272.5" class="bar-val">1080p: $0.54 (¥3.25)</text>
+  <rect x="16" y="284" width="888" height="64" rx="6" fill="#f8fafc" />
+  <text x="181" y="312.0" text-anchor="end" class="model-name">Seedance 2.0 Fast</text>
+  <text x="181" y="326.0" text-anchor="end" class="model-meta">4-15s · Free trial OK</text>
+  <rect x="195" y="290" width="66.5" height="14" rx="3" fill="#0ea5e9" />
+  <text x="267.5" y="300.5" class="bar-val">480p: $0.175 (¥1.05)</text>
+  <rect x="195" y="308" width="79.2" height="14" rx="3" fill="#4f46e5" />
+  <text x="280.2" y="318.5" class="bar-val">720p: $0.21 (¥1.25)</text>
+  <rect x="195" y="326" width="155.2" height="14" rx="3" fill="#0f766e" />
+  <text x="356.2" y="336.5" class="bar-val">1080p: $0.41 (¥2.45)</text>
+  <text x="181" y="367.0" text-anchor="end" class="model-name">Seedance 2.5 Flash</text>
+  <text x="181" y="381.0" text-anchor="end" class="model-meta">4-30s · Free trial OK</text>
+  <rect x="195" y="354" width="69.7" height="14" rx="3" fill="#0ea5e9" />
+  <text x="270.7" y="364.5" class="bar-val">480p: $0.18 (¥1.10)</text>
+  <rect x="195" y="372" width="88.7" height="14" rx="3" fill="#4f46e5" />
+  <text x="289.7" y="382.5" class="bar-val">720p: $0.23 (¥1.40)</text>
+  <rect x="16" y="394" width="888" height="64" rx="6" fill="#f8fafc" />
+  <text x="181" y="422.0" text-anchor="end" class="model-name">HappyWan Prime</text>
+  <text x="181" y="436.0" text-anchor="end" class="model-meta">4-45s · Free trial OK</text>
+  <rect x="195" y="400" width="79.2" height="14" rx="3" fill="#0ea5e9" />
+  <text x="280.2" y="410.5" class="bar-val">480p: $0.21 (¥1.25)</text>
+  <rect x="195" y="418" width="126.7" height="14" rx="3" fill="#4f46e5" />
+  <text x="327.7" y="428.5" class="bar-val">720p: $0.33 (¥2.00)</text>
+  <rect x="195" y="436" width="269.2" height="14" rx="3" fill="#0f766e" />
+  <text x="470.2" y="446.5" class="bar-val">1080p: $0.71 (¥4.25)</text>
+  <text x="181" y="486.0" text-anchor="end" class="model-name">Seedance 2.0</text>
+  <text x="181" y="500.0" text-anchor="end" class="model-meta">4-15s · Top-up tier</text>
+  <rect x="195" y="464" width="85.5" height="14" rx="3" fill="#0ea5e9" />
+  <text x="286.5" y="474.5" class="bar-val">480p: $0.225 (¥1.35)</text>
+  <rect x="195" y="482" width="95.0" height="14" rx="3" fill="#4f46e5" />
+  <text x="296.0" y="492.5" class="bar-val">720p: $0.25 (¥1.50)</text>
+  <rect x="195" y="500" width="316.7" height="14" rx="3" fill="#0f766e" />
+  <text x="517.7" y="510.5" class="bar-val">1080p: $0.83 (¥5.00)</text>
+  <rect x="16" y="522" width="888" height="46" rx="6" fill="#f8fafc" />
+  <text x="181" y="541.0" text-anchor="end" class="model-name">Kling 4.5 Preview</text>
+  <text x="181" y="555.0" text-anchor="end" class="model-meta">4-45s · Top-up tier</text>
+  <rect x="195" y="528" width="88.7" height="14" rx="3" fill="#0ea5e9" />
+  <text x="289.7" y="538.5" class="bar-val">480p: $0.23 (¥1.40)</text>
+  <rect x="195" y="546" width="253.3" height="14" rx="3" fill="#0f766e" />
+  <text x="454.3" y="556.5" class="bar-val">1080p: $0.67 (¥4.00)</text>
+  <text x="181" y="596.0" text-anchor="end" class="model-name">Seedance 2.5</text>
+  <text x="181" y="610.0" text-anchor="end" class="model-meta">4-30s · Top-up tier</text>
+  <rect x="195" y="574" width="114.0" height="14" rx="3" fill="#0ea5e9" />
+  <text x="315.0" y="584.5" class="bar-val">480p: $0.30 (¥1.80)</text>
+  <rect x="195" y="592" width="139.3" height="14" rx="3" fill="#4f46e5" />
+  <text x="340.3" y="602.5" class="bar-val">720p: $0.37 (¥2.20)</text>
+  <rect x="195" y="610" width="364.2" height="14" rx="3" fill="#0f766e" />
+  <text x="565.2" y="620.5" class="bar-val">1080p: $0.96 (¥5.75)</text>
+  <rect x="16" y="632" width="888" height="46" rx="6" fill="#f8fafc" />
+  <text x="181" y="651.0" text-anchor="end" class="model-name">Seedance 2.6</text>
+  <text x="181" y="665.0" text-anchor="end" class="model-meta">4-30s · Top-up tier</text>
+  <rect x="195" y="638" width="123.5" height="14" rx="3" fill="#4f46e5" />
+  <text x="324.5" y="648.5" class="bar-val">720p: $0.325 (¥1.95)</text>
+  <rect x="195" y="656" width="522.5" height="14" rx="3" fill="#0f766e" />
+  <text x="723.5" y="666.5" class="bar-val">1080p: $1.38 (¥8.25)</text>
+  <text x="24" y="734" class="footer">Sorted by lowest 5-second clip cost (USD). Exchange: 600 credits = $1 USD (tax-excl.) | 100 credits = ¥1 CNY. 2K/4K tiers listed in README tables.</text>
+  <text x="24" y="750" class="footer">Volume discounts: automatic 3% (VIP1) / 6% (VIP2) / 9% (VIP3) monthly tiers. Regenerate anytime with scripts/fetch_benchmark.py.</text>
+</svg>

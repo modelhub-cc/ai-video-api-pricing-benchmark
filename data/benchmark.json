@@ -1,0 +1,5242 @@
+{
+  "schema_version": "1.0",
+  "service": "ModelHub",
+  "generated_at": "2026-12-30T02:18:14.802Z",
+  "source_updated_at": "2026-12-30T02:18:14.802Z",
+  "source_api_url": "https://modelhub.cc/api/pricing",
+  "catalog_api_url": "https://modelhub.cc/v1/models",
+  "pricing_page_url": "https://modelhub.cc/pricing?utm_source=pricing_benchmark&utm_medium=github_report&utm_campaign=2027q1",
+  "quick_start_url": "https://modelhub.cc/quick-start?utm_source=pricing_benchmark&utm_medium=github_report&utm_campaign=2027q1",
+  "currency": {
+    "cny_credits_per_unit": 100.0,
+    "usd_credits_per_unit": 600.0,
+    "cny_per_credit": 0.01,
+    "usd_per_credit": 0.001667,
+    "zh_cn_note": "100 credits = ¥1 CNY (prepaid packages via Alipay, no auto-renewal)",
+    "international_note": "1 USD = 600 credits (tax-exclusive one-time prepaid packages; VAT/GST calculated at checkout)"
+  },
+  "free_starter_credits": {
+    "credits": 100,
+    "usd_equivalent": 0.1667,
+    "cny_equivalent": 1.0,
+    "never_expires": true,
+    "note": "New accounts receive 100 free starter credits on registration; credits never expire and failed or moderation-blocked jobs are 100% automatically refunded."
+  },
+  "monthly_tiered_discounts": {
+    "period": "calendar_month",
+    "timezone": "Asia/Shanghai",
+    "tiers": [
+      {
+        "id": "normal",
+        "name": "普通",
+        "min_monthly_credits": 0,
+        "max_monthly_credits": 99999,
+        "discount_rate": 0.0,
+        "discount_percent": 0
+      },
+      {
+        "id": "vip1",
+        "name": "VIP1",
+        "min_monthly_credits": 100000,
+        "max_monthly_credits": 999999,
+        "discount_rate": 0.03,
+        "discount_percent": 3
+      },
+      {
+        "id": "vip2",
+        "name": "VIP2",
+        "min_monthly_credits": 1000000,
+        "max_monthly_credits": 9999999,
+        "discount_rate": 0.06,
+        "discount_percent": 6
+      },
+      {
+        "id": "vip3",
+        "name": "VIP3",
+        "min_monthly_credits": 10000000,
+        "max_monthly_credits": null,
+        "discount_rate": 0.09,
+        "discount_percent": 9
+      }
+    ]
+  },
+  "counts": {
+    "total": 19,
+    "video": 10,
+    "image": 8,
+    "audio": 1
+  },
+  "summary": {
+    "lowest_5s_video": {
+      "slug": "seedance-2.6-flash",
+      "name": "Seedance 2.6 Flash",
+      "resolution": "480p",
+      "credits": 60.0,
+      "usd": 0.1,
+      "cny": 0.6
+    },
+    "lowest_5s_720p_video": {
+      "slug": "seedance-2.0-mini",
+      "name": "Seedance 2.0 Mini",
+      "resolution": "720p",
+      "credits": 75.0,
+      "usd": 0.125,
+      "cny": 0.75
+    },
+    "lowest_5s_1080p_video": {
+      "slug": "seedance-2.0-mini",
+      "name": "Seedance 2.0 Mini",
+      "resolution": "1080p",
+      "credits": 195.0,
+      "usd": 0.325,
+      "cny": 1.95
+    },
+    "lowest_image": {
+      "slug": "gpt-image-2",
+      "name": "GPT Image 2",
+      "spec": "1k/low",
+      "credits": 5.0,
+      "usd": 0.008333,
+      "cny": 0.05
+    },
+    "free_starter_eligible_video_models": 6,
+    "free_starter_eligible_image_models": 8
+  },
+  "video_models": [
+    {
+      "slug": "seedance-2.6-flash",
+      "name": "Seedance 2.6 Flash",
+      "modality": "video",
+      "model_url": "https://modelhub.cc/models/seedance-2.6-flash?utm_source=pricing_benchmark&utm_medium=github_report&utm_campaign=2027q1",
+      "allow_free_trial": true,
+      "fits_free_starter_credits": true,
+      "min_duration_seconds": 4,
+      "max_duration_seconds": 30,
+      "max_free_starter_seconds": 8,
+      "min_clip_credits": 48.0,
+      "entry_resolution": "480p",
+      "entry_clip_5s_usd": 0.1,
+      "entry_clip_5s_cny": 0.6,
+      "entry_clip_5s_credits": 60.0,
+      "modes": [
+        "first_last_frames",
+        "omni_reference"
+      ],
+      "ratios": [
+        "21:9",
+        "16:9",
+        "4:3",
+        "1:1",
+        "3:4",
+        "9:16"
+      ],
+      "supports_generate_audio": true,
+      "tiers": [
+        {
+          "spec": "480p",
+          "resolution": "480p",
+          "credits_per_sec_min": 12.0,
+          "credits_per_sec_max": 12.0,
+          "usd_per_sec_min": 0.02,
+          "usd_per_sec_max": 0.02,
+          "cny_per_sec_min": 0.12,
+          "cny_per_sec_max": 0.12,
+          "clip_5s": {
+            "credits": 60.0,
+            "usd": 0.1,
+            "cny": 0.6,
+            "vip": {
+              "vip1": {
+                "discount_percent": 3,
+                "credits": 58.2,
+                "usd": 0.097,
+                "cny": 0.582
+              },
+              "vip2": {
+                "discount_percent": 6,
+                "credits": 56.4,
+                "usd": 0.094,
+                "cny": 0.564
+              },
+              "vip3": {
+                "discount_percent": 9,
+                "credits": 54.6,
+                "usd": 0.091,
+                "cny": 0.546
+              }
+            }
+          },
+          "clip_10s": {
+            "credits": 120.0,
+            "usd": 0.2,
+            "cny": 1.2,
+            "vip": {
+              "vip1": {
+                "discount_percent": 3,
+                "credits": 116.4,
+                "usd": 0.194,
+                "cny": 1.164
+              },
+              "vip2": {
+                "discount_percent": 6,
+                "credits": 112.8,
+                "usd": 0.188,
+                "cny": 1.128
+              },
+              "vip3": {
+                "discount_percent": 9,
+                "credits": 109.2,
+                "usd": 0.182,
+                "cny": 1.092
+              }
+            }
+          }
+        },
+        {
+          "spec": "720p",
+          "resolution": "720p",
+          "credits_per_sec_min": 18.0,
+          "credits_per_sec_max": 18.0,
+          "usd_per_sec_min": 0.03,
+          "usd_per_sec_max": 0.03,
+          "cny_per_sec_min": 0.18,
+          "cny_per_sec_max": 0.18,
+          "clip_5s": {
+            "credits": 90.0,
+            "usd": 0.15,
+            "cny": 0.9,
+            "vip": {
+              "vip1": {
+                "discount_percent": 3,
+                "credits": 87.3,
+                "usd": 0.1455,
+                "cny": 0.873
+              },
+              "vip2": {
+                "discount_percent": 6,
+                "credits": 84.6,
+                "usd": 0.141,
+                "cny": 0.846
+              },
+              "vip3": {
+                "discount_percent": 9,
+                "credits": 81.9,
+                "usd": 0.1365,
+                "cny": 0.819
+              }
+            }
+          },
+          "clip_10s": {
+            "credits": 180.0,
+            "usd": 0.3,
+            "cny": 1.8,
+            "vip": {
+              "vip1": {
+                "discount_percent": 3,
+                "credits": 174.6,
+                "usd": 0.291,
+                "cny": 1.746
+              },
+              "vip2": {
+                "discount_percent": 6,
+                "credits": 169.2,
+                "usd": 0.282,
+                "cny": 1.692
+              },
+              "vip3": {
+                "discount_percent": 9,
+                "credits": 163.8,
+                "usd": 0.273,
+                "cny": 1.638
+              }
+            }
+          }
+        },
+        {
+          "spec": "1080p",
+          "resolution": "1080p",
+          "credits_per_sec_min": 47.0,
+          "credits_per_sec_max": 47.0,
+          "usd_per_sec_min": 0.078333,
+          "usd_per_sec_max": 0.078333,
+          "cny_per_sec_min": 0.47,
+          "cny_per_sec_max": 0.47,
+          "clip_5s": {
+            "credits": 235.0,
+            "usd": 0.3917,
+            "cny": 2.35,
+            "vip": {
+              "vip1": {
+                "discount_percent": 3,
+                "credits": 227.95,
+                "usd": 0.3799,
+                "cny": 2.2795
+              },
+              "vip2": {
+                "discount_percent": 6,
+                "credits": 220.9,
+                "usd": 0.3682,
+                "cny": 2.209
+              },
+              "vip3": {
+                "discount_percent": 9,
+                "credits": 213.85,
+                "usd": 0.3564,
+                "cny": 2.1385
+              }
+            }
+          },
+          "clip_10s": {
+            "credits": 470.0,
+            "usd": 0.7833,
+            "cny": 4.7,
+            "vip": {
+              "vip1": {
+                "discount_percent": 3,
+                "credits": 455.9,
+                "usd": 0.7598,
+                "cny": 4.559
+              },
+              "vip2": {
+                "discount_percent": 6,
+                "credits": 441.8,
+                "usd": 0.7363,
+                "cny": 4.418
+              },
+              "vip3": {
+                "discount_percent": 9,
+                "credits": 427.7,
+                "usd": 0.7128,
+                "cny": 4.277
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "slug": "seedance-2.0-mini",
+      "name": "Seedance 2.0 Mini",
+      "modality": "video",
+      "model_url": "https://modelhub.cc/models/seedance-2.0-mini?utm_source=pricing_benchmark&utm_medium=github_report&utm_campaign=2027q1",
+      "allow_free_trial": true,
+      "fits_free_starter_credits": true,
+      "min_duration_seconds": 4,
+      "max_duration_seconds": 15,
+      "max_free_starter_seconds": 6,
+      "min_clip_credits": 60.0,
+      "entry_resolution": "480p",
+      "entry_clip_5s_usd": 0.125,
+      "entry_clip_5s_cny": 0.75,
+      "entry_clip_5s_credits": 75.0,
+      "modes": [
+        "first_last_frames",
+        "omni_reference"
+      ],
+      "ratios": [
+        "21:9",
+        "16:9",
+        "4:3",
+        "1:1",
+        "3:4",
+        "9:16"
+      ],
+      "supports_generate_audio": true,
+      "tiers": [
+        {
+          "spec": "480p",
+          "resolution": "480p",
+          "credits_per_sec_min": 15.0,
+          "credits_per_sec_max": 15.0,
+          "usd_per_sec_min": 0.025,
+          "usd_per_sec_max": 0.025,
+          "cny_per_sec_min": 0.15,
+          "cny_per_sec_max": 0.15,
+          "clip_5s": {
+            "credits": 75.0,
+            "usd": 0.125,
+            "cny": 0.75,
+            "vip": {
+              "vip1": {
+                "discount_percent": 3,
+                "credits": 72.75,
+                "usd": 0.1213,
+                "cny": 0.7275
+              },
+              "vip2": {
+                "discount_percent": 6,
+                "credits": 70.5,
+                "usd": 0.1175,
+                "cny": 0.705
+              },
+              "vip3": {
+                "discount_percent": 9,
+                "credits": 68.25,
+                "usd": 0.1138,
+                "cny": 0.6825
+              }
+            }
+          },
+          "clip_10s": {
+            "credits": 150.0,
+            "usd": 0.25,
+            "cny": 1.5,
+            "vip": {
+              "vip1": {
+                "discount_percent": 3,
+                "credits": 145.5,
+                "usd": 0.2425,
+                "cny": 1.455
+              },
+              "vip2": {
+                "discount_percent": 6,
+                "credits": 141.0,
+                "usd": 0.235,
+                "cny": 1.41
+              },
+              "vip3": {
+                "discount_percent": 9,
+                "credits": 136.5,
+                "usd": 0.2275,
+                "cny": 1.365
+              }
+            }
+          }
+        },
+        {
+          "spec": "720p",
+          "resolution": "720p",
+          "credits_per_sec_min": 15.0,
+          "credits_per_sec_max": 15.0,
+          "usd_per_sec_min": 0.025,
+          "usd_per_sec_max": 0.025,
+          "cny_per_sec_min": 0.15,
+          "cny_per_sec_max": 0.15,
+          "clip_5s": {
+            "credits": 75.0,
+            "usd": 0.125,
+            "cny": 0.75,
+            "vip": {
+              "vip1": {
+                "discount_percent": 3,
+                "credits": 72.75,
+                "usd": 0.1213,
+                "cny": 0.7275
+              },
+              "vip2": {
+                "discount_percent": 6,
+                "credits": 70.5,
+                "usd": 0.1175,
+                "cny": 0.705
+              },
+              "vip3": {
+                "discount_percent": 9,
+                "credits": 68.25,
+                "usd": 0.1138,
+                "cny": 0.6825
+              }
+            }
+          },
+          "clip_10s": {
+            "credits": 150.0,
+            "usd": 0.25,
+            "cny": 1.5,
+            "vip": {
+              "vip1": {
+                "discount_percent": 3,
+                "credits": 145.5,
+                "usd": 0.2425,
+                "cny": 1.455
+              },
+              "vip2": {
+                "discount_percent": 6,
+                "credits": 141.0,
+                "usd": 0.235,
+                "cny": 1.41
+              },
+              "vip3": {
+                "discount_percent": 9,
+                "credits": 136.5,
+                "usd": 0.2275,
+                "cny": 1.365
+              }
+            }
+          }
+        },
+        {
+          "spec": "1080p",
+          "resolution": "1080p",
+          "credits_per_sec_min": 39.0,
+          "credits_per_sec_max": 39.0,
+          "usd_per_sec_min": 0.065,
+          "usd_per_sec_max": 0.065,
+          "cny_per_sec_min": 0.39,
+          "cny_per_sec_max": 0.39,
+          "clip_5s": {
+            "credits": 195.0,
+            "usd": 0.325,
+            "cny": 1.95,
+            "vip": {
+              "vip1": {
+                "discount_percent": 3,
+                "credits": 189.15,
+                "usd": 0.3153,
+                "cny": 1.8915
+              },
+              "vip2": {
+                "discount_percent": 6,
+                "credits": 183.3,
+                "usd": 0.3055,
+                "cny": 1.833
+              },
+              "vip3": {
+                "discount_percent": 9,
+                "credits": 177.45,
+                "usd": 0.2958,
+                "cny": 1.7745
+              }
+            }
+          },
+          "clip_10s": {
+            "credits": 390.0,
+            "usd": 0.65,
+            "cny": 3.9,
+            "vip": {
+              "vip1": {
+                "discount_percent": 3,
+                "credits": 378.3,
+                "usd": 0.6305,
+                "cny": 3.783
+              },
+              "vip2": {
+                "discount_percent": 6,
+                "credits": 366.6,
+                "usd": 0.611,
+                "cny": 3.666
+              },
+              "vip3": {
+                "discount_percent": 9,
+                "credits": 354.9,
+                "usd": 0.5915,
+                "cny": 3.549
+              }
+            }
+          }
+        },
+        {
+          "spec": "2k",
+          "resolution": "2k",
+          "credits_per_sec_min": 49.0,
+          "credits_per_sec_max": 49.0,
+          "usd_per_sec_min": 0.081667,
+          "usd_per_sec_max": 0.081667,
+          "cny_per_sec_min": 0.49,
+          "cny_per_sec_max": 0.49,
+          "clip_5s": {
+            "credits": 245.0,
+            "usd": 0.4083,
+            "cny": 2.45,
+            "vip": {
+              "vip1": {
+                "discount_percent": 3,
+                "credits": 237.65,
+                "usd": 0.3961,
+                "cny": 2.3765
+              },
+              "vip2": {
+                "discount_percent": 6,
+                "credits": 230.3,
+                "usd": 0.3838,
+                "cny": 2.303
+              },
+              "vip3": {
+                "discount_percent": 9,
+                "credits": 222.95,
+                "usd": 0.3716,
+                "cny": 2.2295
+              }
+            }
+          },
+          "clip_10s": {
+            "credits": 490.0,
+            "usd": 0.8167,
+            "cny": 4.9,
+            "vip": {
+              "vip1": {
+                "discount_percent": 3,
+                "credits": 475.3,
+                "usd": 0.7922,
+                "cny": 4.753
+              },
+              "vip2": {
+                "discount_percent": 6,
+                "credits": 460.6,
+                "usd": 0.7677,
+                "cny": 4.606
+              },
+              "vip3": {
+                "discount_percent": 9,
+                "credits": 445.9,
+                "usd": 0.7432,
+                "cny": 4.459
+              }
+            }
+          }
+        },
+        {
+          "spec": "4k",
+          "resolution": "4k",
+          "credits_per_sec_min": 69.0,
+          "credits_per_sec_max": 69.0,
+          "usd_per_sec_min": 0.115,
+          "usd_per_sec_max": 0.115,
+          "cny_per_sec_min": 0.69,
+          "cny_per_sec_max": 0.69,
+          "clip_5s": {
+            "credits": 345.0,
+            "usd": 0.575,
+            "cny": 3.45,
+            "vip": {
+              "vip1": {
+                "discount_percent": 3,
+                "credits": 334.65,
+                "usd": 0.5577,
+                "cny": 3.3465
+              },
+              "vip2": {
+                "discount_percent": 6,
+                "credits": 324.3,
+                "usd": 0.5405,
+                "cny": 3.243
+              },
+              "vip3": {
+                "discount_percent": 9,
+                "credits": 313.95,
+                "usd": 0.5232,
+                "cny": 3.1395
+              }
+            }
+          },
+          "clip_10s": {
+            "credits": 690.0,
+            "usd": 1.15,
+            "cny": 6.9,
+            "vip": {
+              "vip1": {
+                "discount_percent": 3,
+                "credits": 669.3,
+                "usd": 1.1155,
+                "cny": 6.693
+              },
+              "vip2": {
+                "discount_percent": 6,
+                "credits": 648.6,
+                "usd": 1.081,
+                "cny": 6.486
+              },
+              "vip3": {
+                "discount_percent": 9,
+                "credits": 627.9,
+                "usd": 1.0465,
+                "cny": 6.279
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "slug": "happywan",
+      "name": "HappyWan",
+      "modality": "video",
+      "model_url": "https://modelhub.cc/models/happywan?utm_source=pricing_benchmark&utm_medium=github_report&utm_campaign=2027q1",
+      "allow_free_trial": true,
+      "fits_free_starter_credits": true,
+      "min_duration_seconds": 4,
+      "max_duration_seconds": 45,
+      "max_free_starter_seconds": 5,
+      "min_clip_credits": 72.0,
+      "entry_resolution": "480p",
+      "entry_clip_5s_usd": 0.15,
+      "entry_clip_5s_cny": 0.9,
+      "entry_clip_5s_credits": 90.0,
+      "modes": [
+        "first_last_frames",
+        "omni_reference"
+      ],
+      "ratios": [
+        "21:9",
+        "16:9",
+        "4:3",
+        "1:1",
+        "3:4",
+        "9:16"
+      ],
+      "supports_generate_audio": true,
+      "tiers": [
+        {
+          "spec": "480p",
+          "resolution": "480p",
+          "credits_per_sec_min": 18.0,
+          "credits_per_sec_max": 18.0,
+          "usd_per_sec_min": 0.03,
+          "usd_per_sec_max": 0.03,
+          "cny_per_sec_min": 0.18,
+          "cny_per_sec_max": 0.18,
+          "clip_5s": {
+            "credits": 90.0,
+            "usd": 0.15,
+            "cny": 0.9,
+            "vip": {
+              "vip1": {
+                "discount_percent": 3,
+                "credits": 87.3,
+                "usd": 0.1455,
+                "cny": 0.873
+              },
+              "vip2": {
+                "discount_percent": 6,
+                "credits": 84.6,
+                "usd": 0.141,
+                "cny": 0.846
+              },
+              "vip3": {
+                "discount_percent": 9,
+                "credits": 81.9,
+                "usd": 0.1365,
+                "cny": 0.819
+              }
+            }
+          },
+          "clip_10s": {
+            "credits": 180.0,
+            "usd": 0.3,
+            "cny": 1.8,
+            "vip": {
+              "vip1": {
+                "discount_percent": 3,
+                "credits": 174.6,
+                "usd": 0.291,
+                "cny": 1.746
+              },
+              "vip2": {
+                "discount_percent": 6,
+                "credits": 169.2,
+                "usd": 0.282,
+                "cny": 1.692
+              },
+              "vip3": {
+                "discount_percent": 9,
+                "credits": 163.8,
+                "usd": 0.273,
+                "cny": 1.638
+              }
+            }
+          }
+        },
+        {
+          "spec": "720p",
+          "resolution": "720p",
+          "credits_per_sec_min": 28.0,
+          "credits_per_sec_max": 28.0,
+          "usd_per_sec_min": 0.046667,
+          "usd_per_sec_max": 0.046667,
+          "cny_per_sec_min": 0.28,
+          "cny_per_sec_max": 0.28,
+          "clip_5s": {
+            "credits": 140.0,
+            "usd": 0.2333,
+            "cny": 1.4,
+            "vip": {
+              "vip1": {
+                "discount_percent": 3,
+                "credits": 135.8,
+                "usd": 0.2263,
+                "cny": 1.358
+              },
+              "vip2": {
+                "discount_percent": 6,
+                "credits": 131.6,
+                "usd": 0.2193,
+                "cny": 1.316
+              },
+              "vip3": {
+                "discount_percent": 9,
+                "credits": 127.4,
+                "usd": 0.2123,
+                "cny": 1.274
+              }
+            }
+          },
+          "clip_10s": {
+            "credits": 280.0,
+            "usd": 0.4667,
+            "cny": 2.8,
+            "vip": {
+              "vip1": {
+                "discount_percent": 3,
+                "credits": 271.6,
+                "usd": 0.4527,
+                "cny": 2.716
+              },
+              "vip2": {
+                "discount_percent": 6,
+                "credits": 263.2,
+                "usd": 0.4387,
+                "cny": 2.632
+              },
+              "vip3": {
+                "discount_percent": 9,
+                "credits": 254.8,
+                "usd": 0.4247,
+                "cny": 2.548
+              }
+            }
+          }
+        },
+        {
+          "spec": "1080p",
+          "resolution": "1080p",
+          "credits_per_sec_min": 65.0,
+          "credits_per_sec_max": 65.0,
+          "usd_per_sec_min": 0.108333,
+          "usd_per_sec_max": 0.108333,
+          "cny_per_sec_min": 0.65,
+          "cny_per_sec_max": 0.65,
+          "clip_5s": {
+            "credits": 325.0,
+            "usd": 0.5417,
+            "cny": 3.25,
+            "vip": {
+              "vip1": {
+                "discount_percent": 3,
+                "credits": 315.25,
+                "usd": 0.5254,
+                "cny": 3.1525
+              },
+              "vip2": {
+                "discount_percent": 6,
+                "credits": 305.5,
+                "usd": 0.5092,
+                "cny": 3.055
+              },
+              "vip3": {
+                "discount_percent": 9,
+                "credits": 295.75,
+                "usd": 0.4929,
+                "cny": 2.9575
+              }
+            }
+          },
+          "clip_10s": {
+            "credits": 650.0,
+            "usd": 1.0833,
+            "cny": 6.5,
+            "vip": {
+              "vip1": {
+                "discount_percent": 3,
+                "credits": 630.5,
+                "usd": 1.0508,
+                "cny": 6.305
+              },
+              "vip2": {
+                "discount_percent": 6,
+                "credits": 611.0,
+                "usd": 1.0183,
+                "cny": 6.11
+              },
+              "vip3": {
+                "discount_percent": 9,
+                "credits": 591.5,
+                "usd": 0.9858,
+                "cny": 5.915
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "slug": "seedance-2.0-fast",
+      "name": "Seedance 2.0 Fast",
+      "modality": "video",
+      "model_url": "https://modelhub.cc/models/seedance-2.0-fast?utm_source=pricing_benchmark&utm_medium=github_report&utm_campaign=2027q1",
+      "allow_free_trial": true,
+      "fits_free_starter_credits": true,
+      "min_duration_seconds": 4,
+      "max_duration_seconds": 15,
+      "max_free_starter_seconds": 4,
+      "min_clip_credits": 84.0,
+      "entry_resolution": "480p",
+      "entry_clip_5s_usd": 0.175,
+      "entry_clip_5s_cny": 1.05,
+      "entry_clip_5s_credits": 105.0,
+      "modes": [
+        "first_last_frames",
+        "omni_reference"
+      ],
+      "ratios": [
+        "21:9",
+        "16:9",
+        "4:3",
+        "1:1",
+        "3:4",
+        "9:16"
+      ],
+      "supports_generate_audio": true,
+      "tiers": [
+        {
+          "spec": "480p",
+          "resolution": "480p",
+          "credits_per_sec_min": 21.0,
+          "credits_per_sec_max": 21.0,
+          "usd_per_sec_min": 0.035,
+          "usd_per_sec_max": 0.035,
+          "cny_per_sec_min": 0.21,
+          "cny_per_sec_max": 0.21,
+          "clip_5s": {
+            "credits": 105.0,
+            "usd": 0.175,
+            "cny": 1.05,
+            "vip": {
+              "vip1": {
+                "discount_percent": 3,
+                "credits": 101.85,
+                "usd": 0.1698,
+                "cny": 1.0185
+              },
+              "vip2": {
+                "discount_percent": 6,
+                "credits": 98.7,
+                "usd": 0.1645,
+                "cny": 0.987
+              },
+              "vip3": {
+                "discount_percent": 9,
+                "credits": 95.55,
+                "usd": 0.1593,
+                "cny": 0.9555
+              }
+            }
+          },
+          "clip_10s": {
+            "credits": 210.0,
+            "usd": 0.35,
+            "cny": 2.1,
+            "vip": {
+              "vip1": {
+                "discount_percent": 3,
+                "credits": 203.7,
+                "usd": 0.3395,
+                "cny": 2.037
+              },
+              "vip2": {
+                "discount_percent": 6,
+                "credits": 197.4,
+                "usd": 0.329,
+                "cny": 1.974
+              },
+              "vip3": {
+                "discount_percent": 9,
+                "credits": 191.1,
+                "usd": 0.3185,
+                "cny": 1.911
+              }
+            }
+          }
+        },
+        {
+          "spec": "720p",
+          "resolution": "720p",
+          "credits_per_sec_min": 25.0,
+          "credits_per_sec_max": 25.0,
+          "usd_per_sec_min": 0.041667,
+          "usd_per_sec_max": 0.041667,
+          "cny_per_sec_min": 0.25,
+          "cny_per_sec_max": 0.25,
+          "clip_5s": {
+            "credits": 125.0,
+            "usd": 0.2083,
+            "cny": 1.25,
+            "vip": {
+              "vip1": {
+                "discount_percent": 3,
+                "credits": 121.25,
+                "usd": 0.2021,
+                "cny": 1.2125
+              },
+              "vip2": {
+                "discount_percent": 6,
+                "credits": 117.5,
+                "usd": 0.1958,
+                "cny": 1.175
+              },
+              "vip3": {
+                "discount_percent": 9,
+                "credits": 113.75,
+                "usd": 0.1896,
+                "cny": 1.1375
+              }
+            }
+          },
+          "clip_10s": {
+            "credits": 250.0,
+            "usd": 0.4167,
+            "cny": 2.5,
+            "vip": {
+              "vip1": {
+                "discount_percent": 3,
+                "credits": 242.5,
+                "usd": 0.4042,
+                "cny": 2.425
+              },
+              "vip2": {
+                "discount_percent": 6,
+                "credits": 235.0,
+                "usd": 0.3917,
+                "cny": 2.35
+              },
+              "vip3": {
+                "discount_percent": 9,
+                "credits": 227.5,
+                "usd": 0.3792,
+                "cny": 2.275
+              }
+            }
+          }
+        },
+        {
+          "spec": "1080p",
+          "resolution": "1080p",
+          "credits_per_sec_min": 49.0,
+          "credits_per_sec_max": 49.0,
+          "usd_per_sec_min": 0.081667,
+          "usd_per_sec_max": 0.081667,
+          "cny_per_sec_min": 0.49,
+          "cny_per_sec_max": 0.49,
+          "clip_5s": {
+            "credits": 245.0,
+            "usd": 0.4083,
+            "cny": 2.45,
+            "vip": {
+              "vip1": {
+                "discount_percent": 3,
+                "credits": 237.65,
+                "usd": 0.3961,
+                "cny": 2.3765
+              },
+              "vip2": {
+                "discount_percent": 6,
+                "credits": 230.3,
+                "usd": 0.3838,
+                "cny": 2.303
+              },
+              "vip3": {
+                "discount_percent": 9,
+                "credits": 222.95,
+                "usd": 0.3716,
+                "cny": 2.2295
+              }
+            }
+          },
+          "clip_10s": {
+            "credits": 490.0,
+            "usd": 0.8167,
+            "cny": 4.9,
+            "vip": {
+              "vip1": {
+                "discount_percent": 3,
+                "credits": 475.3,
+                "usd": 0.7922,
+                "cny": 4.753
+              },
+              "vip2": {
+                "discount_percent": 6,
+                "credits": 460.6,
+                "usd": 0.7677,
+                "cny": 4.606
+              },
+              "vip3": {
+                "discount_percent": 9,
+                "credits": 445.9,
+                "usd": 0.7432,
+                "cny": 4.459
+              }
+            }
+          }
+        },
+        {
+          "spec": "2k",
+          "resolution": "2k",
+          "credits_per_sec_min": 69.0,
+          "credits_per_sec_max": 69.0,
+          "usd_per_sec_min": 0.115,
+          "usd_per_sec_max": 0.115,
+          "cny_per_sec_min": 0.69,
+          "cny_per_sec_max": 0.69,
+          "clip_5s": {
+            "credits": 345.0,
+            "usd": 0.575,
+            "cny": 3.45,
+            "vip": {
+              "vip1": {
+                "discount_percent": 3,
+                "credits": 334.65,
+                "usd": 0.5577,
+                "cny": 3.3465
+              },
+              "vip2": {
+                "discount_percent": 6,
+                "credits": 324.3,
+                "usd": 0.5405,
+                "cny": 3.243
+              },
+              "vip3": {
+                "discount_percent": 9,
+                "credits": 313.95,
+                "usd": 0.5232,
+                "cny": 3.1395
+              }
+            }
+          },
+          "clip_10s": {
+            "credits": 690.0,
+            "usd": 1.15,
+            "cny": 6.9,
+            "vip": {
+              "vip1": {
+                "discount_percent": 3,
+                "credits": 669.3,
+                "usd": 1.1155,
+                "cny": 6.693
+              },
+              "vip2": {
+                "discount_percent": 6,
+                "credits": 648.6,
+                "usd": 1.081,
+                "cny": 6.486
+              },
+              "vip3": {
+                "discount_percent": 9,
+                "credits": 627.9,
+                "usd": 1.0465,
+                "cny": 6.279
+              }
+            }
+          }
+        },
+        {
+          "spec": "4k",
+          "resolution": "4k",
+          "credits_per_sec_min": 89.0,
+          "credits_per_sec_max": 89.0,
+          "usd_per_sec_min": 0.148333,
+          "usd_per_sec_max": 0.148333,
+          "cny_per_sec_min": 0.89,
+          "cny_per_sec_max": 0.89,
+          "clip_5s": {
+            "credits": 445.0,
+            "usd": 0.7417,
+            "cny": 4.45,
+            "vip": {
+              "vip1": {
+                "discount_percent": 3,
+                "credits": 431.65,
+                "usd": 0.7194,
+                "cny": 4.3165
+              },
+              "vip2": {
+                "discount_percent": 6,
+                "credits": 418.3,
+                "usd": 0.6972,
+                "cny": 4.183
+              },
+              "vip3": {
+                "discount_percent": 9,
+                "credits": 404.95,
+                "usd": 0.6749,
+                "cny": 4.0495
+              }
+            }
+          },
+          "clip_10s": {
+            "credits": 890.0,
+            "usd": 1.4833,
+            "cny": 8.9,
+            "vip": {
+              "vip1": {
+                "discount_percent": 3,
+                "credits": 863.3,
+                "usd": 1.4388,
+                "cny": 8.633
+              },
+              "vip2": {
+                "discount_percent": 6,
+                "credits": 836.6,
+                "usd": 1.3943,
+                "cny": 8.366
+              },
+              "vip3": {
+                "discount_percent": 9,
+                "credits": 809.9,
+                "usd": 1.3498,
+                "cny": 8.099
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "slug": "seedance-2.5-flash",
+      "name": "Seedance 2.5 Flash",
+      "modality": "video",
+      "model_url": "https://modelhub.cc/models/seedance-2.5-flash?utm_source=pricing_benchmark&utm_medium=github_report&utm_campaign=2027q1",
+      "allow_free_trial": true,
+      "fits_free_starter_credits": true,
+      "min_duration_seconds": 4,
+      "max_duration_seconds": 30,
+      "max_free_starter_seconds": 4,
+      "min_clip_credits": 88.0,
+      "entry_resolution": "480p",
+      "entry_clip_5s_usd": 0.1833,
+      "entry_clip_5s_cny": 1.1,
+      "entry_clip_5s_credits": 110.0,
+      "modes": [
+        "first_last_frames",
+        "omni_reference"
+      ],
+      "ratios": [
+        "21:9",
+        "16:9",
+        "4:3",
+        "1:1",
+        "3:4",
+        "9:16"
+      ],
+      "supports_generate_audio": true,
+      "tiers": [
+        {
+          "spec": "480p",
+          "resolution": "480p",
+          "credits_per_sec_min": 22.0,
+          "credits_per_sec_max": 22.0,
+          "usd_per_sec_min": 0.036667,
+          "usd_per_sec_max": 0.036667,
+          "cny_per_sec_min": 0.22,
+          "cny_per_sec_max": 0.22,
+          "clip_5s": {
+            "credits": 110.0,
+            "usd": 0.1833,
+            "cny": 1.1,
+            "vip": {
+              "vip1": {
+                "discount_percent": 3,
+                "credits": 106.7,
+                "usd": 0.1778,
+                "cny": 1.067
+              },
+              "vip2": {
+                "discount_percent": 6,
+                "credits": 103.4,
+                "usd": 0.1723,
+                "cny": 1.034
+              },
+              "vip3": {
+                "discount_percent": 9,
+                "credits": 100.1,
+                "usd": 0.1668,
+                "cny": 1.001
+              }
+            }
+          },
+          "clip_10s": {
+            "credits": 220.0,
+            "usd": 0.3667,
+            "cny": 2.2,
+            "vip": {
+              "vip1": {
+                "discount_percent": 3,
+                "credits": 213.4,
+                "usd": 0.3557,
+                "cny": 2.134
+              },
+              "vip2": {
+                "discount_percent": 6,
+                "credits": 206.8,
+                "usd": 0.3447,
+                "cny": 2.068
+              },
+              "vip3": {
+                "discount_percent": 9,
+                "credits": 200.2,
+                "usd": 0.3337,
+                "cny": 2.002
+              }
+            }
+          }
+        },
+        {
+          "spec": "720p",
+          "resolution": "720p",
+          "credits_per_sec_min": 28.0,
+          "credits_per_sec_max": 28.0,
+          "usd_per_sec_min": 0.046667,
+          "usd_per_sec_max": 0.046667,
+          "cny_per_sec_min": 0.28,
+          "cny_per_sec_max": 0.28,
+          "clip_5s": {
+            "credits": 140.0,
+            "usd": 0.2333,
+            "cny": 1.4,
+            "vip": {
+              "vip1": {
+                "discount_percent": 3,
+                "credits": 135.8,
+                "usd": 0.2263,
+                "cny": 1.358
+              },
+              "vip2": {
+                "discount_percent": 6,
+                "credits": 131.6,
+                "usd": 0.2193,
+                "cny": 1.316
+              },
+              "vip3": {
+                "discount_percent": 9,
+                "credits": 127.4,
+                "usd": 0.2123,
+                "cny": 1.274
+              }
+            }
+          },
+          "clip_10s": {
+            "credits": 280.0,
+            "usd": 0.4667,
+            "cny": 2.8,
+            "vip": {
+              "vip1": {
+                "discount_percent": 3,
+                "credits": 271.6,
+                "usd": 0.4527,
+                "cny": 2.716
+              },
+              "vip2": {
+                "discount_percent": 6,
+                "credits": 263.2,
+                "usd": 0.4387,
+                "cny": 2.632
+              },
+              "vip3": {
+                "discount_percent": 9,
+                "credits": 254.8,
+                "usd": 0.4247,
+                "cny": 2.548
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "slug": "happywan-prime",
+      "name": "HappyWan Prime",
+      "modality": "video",
+      "model_url": "https://modelhub.cc/models/happywan-prime?utm_source=pricing_benchmark&utm_medium=github_report&utm_campaign=2027q1",
+      "allow_free_trial": true,
+      "fits_free_starter_credits": true,
+      "min_duration_seconds": 4,
+      "max_duration_seconds": 45,
+      "max_free_starter_seconds": 4,
+      "min_clip_credits": 100.0,
+      "entry_resolution": "480p",
+      "entry_clip_5s_usd": 0.2083,
+      "entry_clip_5s_cny": 1.25,
+      "entry_clip_5s_credits": 125.0,
+      "modes": [
+        "first_last_frames",
+        "omni_reference"
+      ],
+      "ratios": [
+        "21:9",
+        "16:9",
+        "4:3",
+        "1:1",
+        "3:4",
+        "9:16"
+      ],
+      "supports_generate_audio": true,
+      "tiers": [
+        {
+          "spec": "480p",
+          "resolution": "480p",
+          "credits_per_sec_min": 25.0,
+          "credits_per_sec_max": 25.0,
+          "usd_per_sec_min": 0.041667,
+          "usd_per_sec_max": 0.041667,
+          "cny_per_sec_min": 0.25,
+          "cny_per_sec_max": 0.25,
+          "clip_5s": {
+            "credits": 125.0,
+            "usd": 0.2083,
+            "cny": 1.25,
+            "vip": {
+              "vip1": {
+                "discount_percent": 3,
+                "credits": 121.25,
+                "usd": 0.2021,
+                "cny": 1.2125
+              },
+              "vip2": {
+                "discount_percent": 6,
+                "credits": 117.5,
+                "usd": 0.1958,
+                "cny": 1.175
+              },
+              "vip3": {
+                "discount_percent": 9,
+                "credits": 113.75,
+                "usd": 0.1896,
+                "cny": 1.1375
+              }
+            }
+          },
+          "clip_10s": {
+            "credits": 250.0,
+            "usd": 0.4167,
+            "cny": 2.5,
+            "vip": {
+              "vip1": {
+                "discount_percent": 3,
+                "credits": 242.5,
+                "usd": 0.4042,
+                "cny": 2.425
+              },
+              "vip2": {
+                "discount_percent": 6,
+                "credits": 235.0,
+                "usd": 0.3917,
+                "cny": 2.35
+              },
+              "vip3": {
+                "discount_percent": 9,
+                "credits": 227.5,
+                "usd": 0.3792,
+                "cny": 2.275
+              }
+            }
+          }
+        },
+        {
+          "spec": "720p",
+          "resolution": "720p",
+          "credits_per_sec_min": 40.0,
+          "credits_per_sec_max": 40.0,
+          "usd_per_sec_min": 0.066667,
+          "usd_per_sec_max": 0.066667,
+          "cny_per_sec_min": 0.4,
+          "cny_per_sec_max": 0.4,
+          "clip_5s": {
+            "credits": 200.0,
+            "usd": 0.3333,
+            "cny": 2.0,
+            "vip": {
+              "vip1": {
+                "discount_percent": 3,
+                "credits": 194.0,
+                "usd": 0.3233,
+                "cny": 1.94
+              },
+              "vip2": {
+                "discount_percent": 6,
+                "credits": 188.0,
+                "usd": 0.3133,
+                "cny": 1.88
+              },
+              "vip3": {
+                "discount_percent": 9,
+                "credits": 182.0,
+                "usd": 0.3033,
+                "cny": 1.82
+              }
+            }
+          },
+          "clip_10s": {
+            "credits": 400.0,
+            "usd": 0.6667,
+            "cny": 4.0,
+            "vip": {
+              "vip1": {
+                "discount_percent": 3,
+                "credits": 388.0,
+                "usd": 0.6467,
+                "cny": 3.88
+              },
+              "vip2": {
+                "discount_percent": 6,
+                "credits": 376.0,
+                "usd": 0.6267,
+                "cny": 3.76
+              },
+              "vip3": {
+                "discount_percent": 9,
+                "credits": 364.0,
+                "usd": 0.6067,
+                "cny": 3.64
+              }
+            }
+          }
+        },
+        {
+          "spec": "1080p",
+          "resolution": "1080p",
+          "credits_per_sec_min": 85.0,
+          "credits_per_sec_max": 85.0,
+          "usd_per_sec_min": 0.141667,
+          "usd_per_sec_max": 0.141667,
+          "cny_per_sec_min": 0.85,
+          "cny_per_sec_max": 0.85,
+          "clip_5s": {
+            "credits": 425.0,
+            "usd": 0.7083,
+            "cny": 4.25,
+            "vip": {
+              "vip1": {
+                "discount_percent": 3,
+                "credits": 412.25,
+                "usd": 0.6871,
+                "cny": 4.1225
+              },
+              "vip2": {
+                "discount_percent": 6,
+                "credits": 399.5,
+                "usd": 0.6658,
+                "cny": 3.995
+              },
+              "vip3": {
+                "discount_percent": 9,
+                "credits": 386.75,
+                "usd": 0.6446,
+                "cny": 3.8675
+              }
+            }
+          },
+          "clip_10s": {
+            "credits": 850.0,
+            "usd": 1.4167,
+            "cny": 8.5,
+            "vip": {
+              "vip1": {
+                "discount_percent": 3,
+                "credits": 824.5,
+                "usd": 1.3742,
+                "cny": 8.245
+              },
+              "vip2": {
+                "discount_percent": 6,
+                "credits": 799.0,
+                "usd": 1.3317,
+                "cny": 7.99
+              },
+              "vip3": {
+                "discount_percent": 9,
+                "credits": 773.5,
+                "usd": 1.2892,
+                "cny": 7.735
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "slug": "seedance-2.0",
+      "name": "Seedance 2.0",
+      "modality": "video",
+      "model_url": "https://modelhub.cc/models/seedance-2.0?utm_source=pricing_benchmark&utm_medium=github_report&utm_campaign=2027q1",
+      "allow_free_trial": true,
+      "fits_free_starter_credits": false,
+      "min_duration_seconds": 4,
+      "max_duration_seconds": 15,
+      "max_free_starter_seconds": 0,
+      "min_clip_credits": 108.0,
+      "entry_resolution": "480p",
+      "entry_clip_5s_usd": 0.225,
+      "entry_clip_5s_cny": 1.35,
+      "entry_clip_5s_credits": 135.0,
+      "modes": [
+        "first_last_frames",
+        "omni_reference"
+      ],
+      "ratios": [
+        "21:9",
+        "16:9",
+        "4:3",
+        "1:1",
+        "3:4",
+        "9:16"
+      ],
+      "supports_generate_audio": true,
+      "tiers": [
+        {
+          "spec": "480p",
+          "resolution": "480p",
+          "credits_per_sec_min": 27.0,
+          "credits_per_sec_max": 27.0,
+          "usd_per_sec_min": 0.045,
+          "usd_per_sec_max": 0.045,
+          "cny_per_sec_min": 0.27,
+          "cny_per_sec_max": 0.27,
+          "clip_5s": {
+            "credits": 135.0,
+            "usd": 0.225,
+            "cny": 1.35,
+            "vip": {
+              "vip1": {
+                "discount_percent": 3,
+                "credits": 130.95,
+                "usd": 0.2182,
+                "cny": 1.3095
+              },
+              "vip2": {
+                "discount_percent": 6,
+                "credits": 126.9,
+                "usd": 0.2115,
+                "cny": 1.269
+              },
+              "vip3": {
+                "discount_percent": 9,
+                "credits": 122.85,
+                "usd": 0.2048,
+                "cny": 1.2285
+              }
+            }
+          },
+          "clip_10s": {
+            "credits": 270.0,
+            "usd": 0.45,
+            "cny": 2.7,
+            "vip": {
+              "vip1": {
+                "discount_percent": 3,
+                "credits": 261.9,
+                "usd": 0.4365,
+                "cny": 2.619
+              },
+              "vip2": {
+                "discount_percent": 6,
+                "credits": 253.8,
+                "usd": 0.423,
+                "cny": 2.538
+              },
+              "vip3": {
+                "discount_percent": 9,
+                "credits": 245.7,
+                "usd": 0.4095,
+                "cny": 2.457
+              }
+            }
+          }
+        },
+        {
+          "spec": "720p",
+          "resolution": "720p",
+          "credits_per_sec_min": 30.0,
+          "credits_per_sec_max": 30.0,
+          "usd_per_sec_min": 0.05,
+          "usd_per_sec_max": 0.05,
+          "cny_per_sec_min": 0.3,
+          "cny_per_sec_max": 0.3,
+          "clip_5s": {
+            "credits": 150.0,
+            "usd": 0.25,
+            "cny": 1.5,
+            "vip": {
+              "vip1": {
+                "discount_percent": 3,
+                "credits": 145.5,
+                "usd": 0.2425,
+                "cny": 1.455
+              },
+              "vip2": {
+                "discount_percent": 6,
+                "credits": 141.0,
+                "usd": 0.235,
+                "cny": 1.41
+              },
+              "vip3": {
+                "discount_percent": 9,
+                "credits": 136.5,
+                "usd": 0.2275,
+                "cny": 1.365
+              }
+            }
+          },
+          "clip_10s": {
+            "credits": 300.0,
+            "usd": 0.5,
+            "cny": 3.0,
+            "vip": {
+              "vip1": {
+                "discount_percent": 3,
+                "credits": 291.0,
+                "usd": 0.485,
+                "cny": 2.91
+              },
+              "vip2": {
+                "discount_percent": 6,
+                "credits": 282.0,
+                "usd": 0.47,
+                "cny": 2.82
+              },
+              "vip3": {
+                "discount_percent": 9,
+                "credits": 273.0,
+                "usd": 0.455,
+                "cny": 2.73
+              }
+            }
+          }
+        },
+        {
+          "spec": "1080p",
+          "resolution": "1080p",
+          "credits_per_sec_min": 100.0,
+          "credits_per_sec_max": 100.0,
+          "usd_per_sec_min": 0.166667,
+          "usd_per_sec_max": 0.166667,
+          "cny_per_sec_min": 1.0,
+          "cny_per_sec_max": 1.0,
+          "clip_5s": {
+            "credits": 500.0,
+            "usd": 0.8333,
+            "cny": 5.0,
+            "vip": {
+              "vip1": {
+                "discount_percent": 3,
+                "credits": 485.0,
+                "usd": 0.8083,
+                "cny": 4.85
+              },
+              "vip2": {
+                "discount_percent": 6,
+                "credits": 470.0,
+                "usd": 0.7833,
+                "cny": 4.7
+              },
+              "vip3": {
+                "discount_percent": 9,
+                "credits": 455.0,
+                "usd": 0.7583,
+                "cny": 4.55
+              }
+            }
+          },
+          "clip_10s": {
+            "credits": 1000.0,
+            "usd": 1.6667,
+            "cny": 10.0,
+            "vip": {
+              "vip1": {
+                "discount_percent": 3,
+                "credits": 970.0,
+                "usd": 1.6167,
+                "cny": 9.7
+              },
+              "vip2": {
+                "discount_percent": 6,
+                "credits": 940.0,
+                "usd": 1.5667,
+                "cny": 9.4
+              },
+              "vip3": {
+                "discount_percent": 9,
+                "credits": 910.0,
+                "usd": 1.5167,
+                "cny": 9.1
+              }
+            }
+          }
+        },
+        {
+          "spec": "2160p",
+          "resolution": "2160p",
+          "credits_per_sec_min": 250.0,
+          "credits_per_sec_max": 250.0,
+          "usd_per_sec_min": 0.416667,
+          "usd_per_sec_max": 0.416667,
+          "cny_per_sec_min": 2.5,
+          "cny_per_sec_max": 2.5,
+          "clip_5s": {
+            "credits": 1250.0,
+            "usd": 2.0833,
+            "cny": 12.5,
+            "vip": {
+              "vip1": {
+                "discount_percent": 3,
+                "credits": 1212.5,
+                "usd": 2.0208,
+                "cny": 12.125
+              },
+              "vip2": {
+                "discount_percent": 6,
+                "credits": 1175.0,
+                "usd": 1.9583,
+                "cny": 11.75
+              },
+              "vip3": {
+                "discount_percent": 9,
+                "credits": 1137.5,
+                "usd": 1.8958,
+                "cny": 11.375
+              }
+            }
+          },
+          "clip_10s": {
+            "credits": 2500.0,
+            "usd": 4.1667,
+            "cny": 25.0,
+            "vip": {
+              "vip1": {
+                "discount_percent": 3,
+                "credits": 2425.0,
+                "usd": 4.0417,
+                "cny": 24.25
+              },
+              "vip2": {
+                "discount_percent": 6,
+                "credits": 2350.0,
+                "usd": 3.9167,
+                "cny": 23.5
+              },
+              "vip3": {
+                "discount_percent": 9,
+                "credits": 2275.0,
+                "usd": 3.7917,
+                "cny": 22.75
+              }
+            }
+          }
+        },
+        {
+          "spec": "4k",
+          "resolution": "4k",
+          "credits_per_sec_min": 250.0,
+          "credits_per_sec_max": 250.0,
+          "usd_per_sec_min": 0.416667,
+          "usd_per_sec_max": 0.416667,
+          "cny_per_sec_min": 2.5,
+          "cny_per_sec_max": 2.5,
+          "clip_5s": {
+            "credits": 1250.0,
+            "usd": 2.0833,
+            "cny": 12.5,
+            "vip": {
+              "vip1": {
+                "discount_percent": 3,
+                "credits": 1212.5,
+                "usd": 2.0208,
+                "cny": 12.125
+              },
+              "vip2": {
+                "discount_percent": 6,
+                "credits": 1175.0,
+                "usd": 1.9583,
+                "cny": 11.75
+              },
+              "vip3": {
+                "discount_percent": 9,
+                "credits": 1137.5,
+                "usd": 1.8958,
+                "cny": 11.375
+              }
+            }
+          },
+          "clip_10s": {
+            "credits": 2500.0,
+            "usd": 4.1667,
+            "cny": 25.0,
+            "vip": {
+              "vip1": {
+                "discount_percent": 3,
+                "credits": 2425.0,
+                "usd": 4.0417,
+                "cny": 24.25
+              },
+              "vip2": {
+                "discount_percent": 6,
+                "credits": 2350.0,
+                "usd": 3.9167,
+                "cny": 23.5
+              },
+              "vip3": {
+                "discount_percent": 9,
+                "credits": 2275.0,
+                "usd": 3.7917,
+                "cny": 22.75
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "slug": "kling-4.5-preview",
+      "name": "Kling 4.5 Preview",
+      "modality": "video",
+      "model_url": "https://modelhub.cc/models/kling-4.5-preview?utm_source=pricing_benchmark&utm_medium=github_report&utm_campaign=2027q1",
+      "allow_free_trial": true,
+      "fits_free_starter_credits": false,
+      "min_duration_seconds": 4,
+      "max_duration_seconds": 45,
+      "max_free_starter_seconds": 0,
+      "min_clip_credits": 112.0,
+      "entry_resolution": "480p",
+      "entry_clip_5s_usd": 0.2333,
+      "entry_clip_5s_cny": 1.4,
+      "entry_clip_5s_credits": 140.0,
+      "modes": [
+        "first_last_frames",
+        "omni_reference"
+      ],
+      "ratios": [
+        "21:9",
+        "16:9",
+        "4:3",
+        "1:1",
+        "3:4",
+        "9:16"
+      ],
+      "supports_generate_audio": true,
+      "tiers": [
+        {
+          "spec": "480p",
+          "resolution": "480p",
+          "credits_per_sec_min": 28.0,
+          "credits_per_sec_max": 28.0,
+          "usd_per_sec_min": 0.046667,
+          "usd_per_sec_max": 0.046667,
+          "cny_per_sec_min": 0.28,
+          "cny_per_sec_max": 0.28,
+          "clip_5s": {
+            "credits": 140.0,
+            "usd": 0.2333,
+            "cny": 1.4,
+            "vip": {
+              "vip1": {
+                "discount_percent": 3,
+                "credits": 135.8,
+                "usd": 0.2263,
+                "cny": 1.358
+              },
+              "vip2": {
+                "discount_percent": 6,
+                "credits": 131.6,
+                "usd": 0.2193,
+                "cny": 1.316
+              },
+              "vip3": {
+                "discount_percent": 9,
+                "credits": 127.4,
+                "usd": 0.2123,
+                "cny": 1.274
+              }
+            }
+          },
+          "clip_10s": {
+            "credits": 280.0,
+            "usd": 0.4667,
+            "cny": 2.8,
+            "vip": {
+              "vip1": {
+                "discount_percent": 3,
+                "credits": 271.6,
+                "usd": 0.4527,
+                "cny": 2.716
+              },
+              "vip2": {
+                "discount_percent": 6,
+                "credits": 263.2,
+                "usd": 0.4387,
+                "cny": 2.632
+              },
+              "vip3": {
+                "discount_percent": 9,
+                "credits": 254.8,
+                "usd": 0.4247,
+                "cny": 2.548
+              }
+            }
+          }
+        },
+        {
+          "spec": "1080p",
+          "resolution": "1080p",
+          "credits_per_sec_min": 80.0,
+          "credits_per_sec_max": 80.0,
+          "usd_per_sec_min": 0.133333,
+          "usd_per_sec_max": 0.133333,
+          "cny_per_sec_min": 0.8,
+          "cny_per_sec_max": 0.8,
+          "clip_5s": {
+            "credits": 400.0,
+            "usd": 0.6667,
+            "cny": 4.0,
+            "vip": {
+              "vip1": {
+                "discount_percent": 3,
+                "credits": 388.0,
+                "usd": 0.6467,
+                "cny": 3.88
+              },
+              "vip2": {
+                "discount_percent": 6,
+                "credits": 376.0,
+                "usd": 0.6267,
+                "cny": 3.76
+              },
+              "vip3": {
+                "discount_percent": 9,
+                "credits": 364.0,
+                "usd": 0.6067,
+                "cny": 3.64
+              }
+            }
+          },
+          "clip_10s": {
+            "credits": 800.0,
+            "usd": 1.3333,
+            "cny": 8.0,
+            "vip": {
+              "vip1": {
+                "discount_percent": 3,
+                "credits": 776.0,
+                "usd": 1.2933,
+                "cny": 7.76
+              },
+              "vip2": {
+                "discount_percent": 6,
+                "credits": 752.0,
+                "usd": 1.2533,
+                "cny": 7.52
+              },
+              "vip3": {
+                "discount_percent": 9,
+                "credits": 728.0,
+                "usd": 1.2133,
+                "cny": 7.28
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "slug": "seedance-2.5",
+      "name": "Seedance 2.5",
+      "modality": "video",
+      "model_url": "https://modelhub.cc/models/seedance-2.5?utm_source=pricing_benchmark&utm_medium=github_report&utm_campaign=2027q1",
+      "allow_free_trial": false,
+      "fits_free_starter_credits": false,
+      "min_duration_seconds": 4,
+      "max_duration_seconds": 30,
+      "max_free_starter_seconds": 0,
+      "min_clip_credits": 144.0,
+      "entry_resolution": "480p",
+      "entry_clip_5s_usd": 0.3,
+      "entry_clip_5s_cny": 1.8,
+      "entry_clip_5s_credits": 180.0,
+      "modes": [
+        "first_last_frames",
+        "omni_reference"
+      ],
+      "ratios": [
+        "21:9",
+        "16:9",
+        "4:3",
+        "1:1",
+        "3:4",
+        "9:16"
+      ],
+      "supports_generate_audio": true,
+      "tiers": [
+        {
+          "spec": "480p",
+          "resolution": "480p",
+          "credits_per_sec_min": 36.0,
+          "credits_per_sec_max": 36.0,
+          "usd_per_sec_min": 0.06,
+          "usd_per_sec_max": 0.06,
+          "cny_per_sec_min": 0.36,
+          "cny_per_sec_max": 0.36,
+          "clip_5s": {
+            "credits": 180.0,
+            "usd": 0.3,
+            "cny": 1.8,
+            "vip": {
+              "vip1": {
+                "discount_percent": 3,
+                "credits": 174.6,
+                "usd": 0.291,
+                "cny": 1.746
+              },
+              "vip2": {
+                "discount_percent": 6,
+                "credits": 169.2,
+                "usd": 0.282,
+                "cny": 1.692
+              },
+              "vip3": {
+                "discount_percent": 9,
+                "credits": 163.8,
+                "usd": 0.273,
+                "cny": 1.638
+              }
+            }
+          },
+          "clip_10s": {
+            "credits": 360.0,
+            "usd": 0.6,
+            "cny": 3.6,
+            "vip": {
+              "vip1": {
+                "discount_percent": 3,
+                "credits": 349.2,
+                "usd": 0.582,
+                "cny": 3.492
+              },
+              "vip2": {
+                "discount_percent": 6,
+                "credits": 338.4,
+                "usd": 0.564,
+                "cny": 3.384
+              },
+              "vip3": {
+                "discount_percent": 9,
+                "credits": 327.6,
+                "usd": 0.546,
+                "cny": 3.276
+              }
+            }
+          }
+        },
+        {
+          "spec": "720p",
+          "resolution": "720p",
+          "credits_per_sec_min": 44.0,
+          "credits_per_sec_max": 44.0,
+          "usd_per_sec_min": 0.073333,
+          "usd_per_sec_max": 0.073333,
+          "cny_per_sec_min": 0.44,
+          "cny_per_sec_max": 0.44,
+          "clip_5s": {
+            "credits": 220.0,
+            "usd": 0.3667,
+            "cny": 2.2,
+            "vip": {
+              "vip1": {
+                "discount_percent": 3,
+                "credits": 213.4,
+                "usd": 0.3557,
+                "cny": 2.134
+              },
+              "vip2": {
+                "discount_percent": 6,
+                "credits": 206.8,
+                "usd": 0.3447,
+                "cny": 2.068
+              },
+              "vip3": {
+                "discount_percent": 9,
+                "credits": 200.2,
+                "usd": 0.3337,
+                "cny": 2.002
+              }
+            }
+          },
+          "clip_10s": {
+            "credits": 440.0,
+            "usd": 0.7333,
+            "cny": 4.4,
+            "vip": {
+              "vip1": {
+                "discount_percent": 3,
+                "credits": 426.8,
+                "usd": 0.7113,
+                "cny": 4.268
+              },
+              "vip2": {
+                "discount_percent": 6,
+                "credits": 413.6,
+                "usd": 0.6893,
+                "cny": 4.136
+              },
+              "vip3": {
+                "discount_percent": 9,
+                "credits": 400.4,
+                "usd": 0.6673,
+                "cny": 4.004
+              }
+            }
+          }
+        },
+        {
+          "spec": "1080p",
+          "resolution": "1080p",
+          "credits_per_sec_min": 115.0,
+          "credits_per_sec_max": 115.0,
+          "usd_per_sec_min": 0.191667,
+          "usd_per_sec_max": 0.191667,
+          "cny_per_sec_min": 1.15,
+          "cny_per_sec_max": 1.15,
+          "clip_5s": {
+            "credits": 575.0,
+            "usd": 0.9583,
+            "cny": 5.75,
+            "vip": {
+              "vip1": {
+                "discount_percent": 3,
+                "credits": 557.75,
+                "usd": 0.9296,
+                "cny": 5.5775
+              },
+              "vip2": {
+                "discount_percent": 6,
+                "credits": 540.5,
+                "usd": 0.9008,
+                "cny": 5.405
+              },
+              "vip3": {
+                "discount_percent": 9,
+                "credits": 523.25,
+                "usd": 0.8721,
+                "cny": 5.2325
+              }
+            }
+          },
+          "clip_10s": {
+            "credits": 1150.0,
+            "usd": 1.9167,
+            "cny": 11.5,
+            "vip": {
+              "vip1": {
+                "discount_percent": 3,
+                "credits": 1115.5,
+                "usd": 1.8592,
+                "cny": 11.155
+              },
+              "vip2": {
+                "discount_percent": 6,
+                "credits": 1081.0,
+                "usd": 1.8017,
+                "cny": 10.81
+              },
+              "vip3": {
+                "discount_percent": 9,
+                "credits": 1046.5,
+                "usd": 1.7442,
+                "cny": 10.465
+              }
+            }
+          }
+        },
+        {
+          "spec": "4k",
+          "resolution": "4k",
+          "credits_per_sec_min": 260.0,
+          "credits_per_sec_max": 260.0,
+          "usd_per_sec_min": 0.433333,
+          "usd_per_sec_max": 0.433333,
+          "cny_per_sec_min": 2.6,
+          "cny_per_sec_max": 2.6,
+          "clip_5s": {
+            "credits": 1300.0,
+            "usd": 2.1667,
+            "cny": 13.0,
+            "vip": {
+              "vip1": {
+                "discount_percent": 3,
+                "credits": 1261.0,
+                "usd": 2.1017,
+                "cny": 12.61
+              },
+              "vip2": {
+                "discount_percent": 6,
+                "credits": 1222.0,
+                "usd": 2.0367,
+                "cny": 12.22
+              },
+              "vip3": {
+                "discount_percent": 9,
+                "credits": 1183.0,
+                "usd": 1.9717,
+                "cny": 11.83
+              }
+            }
+          },
+          "clip_10s": {
+            "credits": 2600.0,
+            "usd": 4.3333,
+            "cny": 26.0,
+            "vip": {
+              "vip1": {
+                "discount_percent": 3,
+                "credits": 2522.0,
+                "usd": 4.2033,
+                "cny": 25.22
+              },
+              "vip2": {
+                "discount_percent": 6,
+                "credits": 2444.0,
+                "usd": 4.0733,
+                "cny": 24.44
+              },
+              "vip3": {
+                "discount_percent": 9,
+                "credits": 2366.0,
+                "usd": 3.9433,
+                "cny": 23.66
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "slug": "seedance-2.6",
+      "name": "Seedance 2.6",
+      "modality": "video",
+      "model_url": "https://modelhub.cc/models/seedance-2.6?utm_source=pricing_benchmark&utm_medium=github_report&utm_campaign=2027q1",
+      "allow_free_trial": false,
+      "fits_free_starter_credits": false,
+      "min_duration_seconds": 4,
+      "max_duration_seconds": 30,
+      "max_free_starter_seconds": 0,
+      "min_clip_credits": 156.0,
+      "entry_resolution": "720p",
+      "entry_clip_5s_usd": 0.325,
+      "entry_clip_5s_cny": 1.95,
+      "entry_clip_5s_credits": 195.0,
+      "modes": [
+        "first_last_frames",
+        "omni_reference"
+      ],
+      "ratios": [
+        "21:9",
+        "16:9",
+        "4:3",
+        "1:1",
+        "3:4",
+        "9:16"
+      ],
+      "supports_generate_audio": true,
+      "tiers": [
+        {
+          "spec": "720p",
+          "resolution": "720p",
+          "credits_per_sec_min": 39.0,
+          "credits_per_sec_max": 39.0,
+          "usd_per_sec_min": 0.065,
+          "usd_per_sec_max": 0.065,
+          "cny_per_sec_min": 0.39,
+          "cny_per_sec_max": 0.39,
+          "clip_5s": {
+            "credits": 195.0,
+            "usd": 0.325,
+            "cny": 1.95,
+            "vip": {
+              "vip1": {
+                "discount_percent": 3,
+                "credits": 189.15,
+                "usd": 0.3153,
+                "cny": 1.8915
+              },
+              "vip2": {
+                "discount_percent": 6,
+                "credits": 183.3,
+                "usd": 0.3055,
+                "cny": 1.833
+              },
+              "vip3": {
+                "discount_percent": 9,
+                "credits": 177.45,
+                "usd": 0.2958,
+                "cny": 1.7745
+              }
+            }
+          },
+          "clip_10s": {
+            "credits": 390.0,
+            "usd": 0.65,
+            "cny": 3.9,
+            "vip": {
+              "vip1": {
+                "discount_percent": 3,
+                "credits": 378.3,
+                "usd": 0.6305,
+                "cny": 3.783
+              },
+              "vip2": {
+                "discount_percent": 6,
+                "credits": 366.6,
+                "usd": 0.611,
+                "cny": 3.666
+              },
+              "vip3": {
+                "discount_percent": 9,
+                "credits": 354.9,
+                "usd": 0.5915,
+                "cny": 3.549
+              }
+            }
+          }
+        },
+        {
+          "spec": "1080p",
+          "resolution": "1080p",
+          "credits_per_sec_min": 165.0,
+          "credits_per_sec_max": 165.0,
+          "usd_per_sec_min": 0.275,
+          "usd_per_sec_max": 0.275,
+          "cny_per_sec_min": 1.65,
+          "cny_per_sec_max": 1.65,
+          "clip_5s": {
+            "credits": 825.0,
+            "usd": 1.375,
+            "cny": 8.25,
+            "vip": {
+              "vip1": {
+                "discount_percent": 3,
+                "credits": 800.25,
+                "usd": 1.3337,
+                "cny": 8.0025
+              },
+              "vip2": {
+                "discount_percent": 6,
+                "credits": 775.5,
+                "usd": 1.2925,
+                "cny": 7.755
+              },
+              "vip3": {
+                "discount_percent": 9,
+                "credits": 750.75,
+                "usd": 1.2512,
+                "cny": 7.5075
+              }
+            }
+          },
+          "clip_10s": {
+            "credits": 1650.0,
+            "usd": 2.75,
+            "cny": 16.5,
+            "vip": {
+              "vip1": {
+                "discount_percent": 3,
+                "credits": 1600.5,
+                "usd": 2.6675,
+                "cny": 16.005
+              },
+              "vip2": {
+                "discount_percent": 6,
+                "credits": 1551.0,
+                "usd": 2.585,
+                "cny": 15.51
+              },
+              "vip3": {
+                "discount_percent": 9,
+                "credits": 1501.5,
+                "usd": 2.5025,
+                "cny": 15.015
+              }
+            }
+          }
+        },
+        {
+          "spec": "4k",
+          "resolution": "4k",
+          "credits_per_sec_min": 235.0,
+          "credits_per_sec_max": 235.0,
+          "usd_per_sec_min": 0.391667,
+          "usd_per_sec_max": 0.391667,
+          "cny_per_sec_min": 2.35,
+          "cny_per_sec_max": 2.35,
+          "clip_5s": {
+            "credits": 1175.0,
+            "usd": 1.9583,
+            "cny": 11.75,
+            "vip": {
+              "vip1": {
+                "discount_percent": 3,
+                "credits": 1139.75,
+                "usd": 1.8996,
+                "cny": 11.3975
+              },
+              "vip2": {
+                "discount_percent": 6,
+                "credits": 1104.5,
+                "usd": 1.8408,
+                "cny": 11.045
+              },
+              "vip3": {
+                "discount_percent": 9,
+                "credits": 1069.25,
+                "usd": 1.7821,
+                "cny": 10.6925
+              }
+            }
+          },
+          "clip_10s": {
+            "credits": 2350.0,
+            "usd": 3.9167,
+            "cny": 23.5,
+            "vip": {
+              "vip1": {
+                "discount_percent": 3,
+                "credits": 2279.5,
+                "usd": 3.7992,
+                "cny": 22.795
+              },
+              "vip2": {
+                "discount_percent": 6,
+                "credits": 2209.0,
+                "usd": 3.6817,
+                "cny": 22.09
+              },
+              "vip3": {
+                "discount_percent": 9,
+                "credits": 2138.5,
+                "usd": 3.5642,
+                "cny": 21.385
+              }
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "image_models": [
+    {
+      "slug": "gpt-image-2",
+      "name": "GPT Image 2",
+      "modality": "image",
+      "model_url": "https://modelhub.cc/models/gpt-image-2?utm_source=pricing_benchmark&utm_medium=github_report&utm_campaign=2027q1",
+      "allow_free_trial": true,
+      "fits_free_starter_credits": true,
+      "max_free_starter_images": 20,
+      "resolutions": [
+        "1k",
+        "2k",
+        "4k"
+      ],
+      "qualities": [
+        "low",
+        "medium",
+        "high"
+      ],
+      "entry_spec": "1k/low",
+      "entry_credits": 5.0,
+      "entry_usd": 0.008333,
+      "entry_cny": 0.05,
+      "max_spec": "4k/high",
+      "max_credits": 30.0,
+      "max_usd": 0.05,
+      "max_cny": 0.3,
+      "tiers": [
+        {
+          "spec": "1k/low",
+          "resolution": "1k",
+          "quality": "low",
+          "credits": 5.0,
+          "usd": 0.008333,
+          "cny": 0.05,
+          "vip": {
+            "vip1": {
+              "discount_percent": 3,
+              "credits": 4.85,
+              "usd": 0.0081,
+              "cny": 0.0485
+            },
+            "vip2": {
+              "discount_percent": 6,
+              "credits": 4.7,
+              "usd": 0.0078,
+              "cny": 0.047
+            },
+            "vip3": {
+              "discount_percent": 9,
+              "credits": 4.55,
+              "usd": 0.0076,
+              "cny": 0.0455
+            }
+          }
+        },
+        {
+          "spec": "1k/medium",
+          "resolution": "1k",
+          "quality": "medium",
+          "credits": 9.0,
+          "usd": 0.015,
+          "cny": 0.09,
+          "vip": {
+            "vip1": {
+              "discount_percent": 3,
+              "credits": 8.73,
+              "usd": 0.0146,
+              "cny": 0.0873
+            },
+            "vip2": {
+              "discount_percent": 6,
+              "credits": 8.46,
+              "usd": 0.0141,
+              "cny": 0.0846
+            },
+            "vip3": {
+              "discount_percent": 9,
+              "credits": 8.19,
+              "usd": 0.0137,
+              "cny": 0.0819
+            }
+          }
+        },
+        {
+          "spec": "1k/high",
+          "resolution": "1k",
+          "quality": "high",
+          "credits": 18.0,
+          "usd": 0.03,
+          "cny": 0.18,
+          "vip": {
+            "vip1": {
+              "discount_percent": 3,
+              "credits": 17.46,
+              "usd": 0.0291,
+              "cny": 0.1746
+            },
+            "vip2": {
+              "discount_percent": 6,
+              "credits": 16.92,
+              "usd": 0.0282,
+              "cny": 0.1692
+            },
+            "vip3": {
+              "discount_percent": 9,
+              "credits": 16.38,
+              "usd": 0.0273,
+              "cny": 0.1638
+            }
+          }
+        },
+        {
+          "spec": "2k/low",
+          "resolution": "2k",
+          "quality": "low",
+          "credits": 8.0,
+          "usd": 0.013333,
+          "cny": 0.08,
+          "vip": {
+            "vip1": {
+              "discount_percent": 3,
+              "credits": 7.76,
+              "usd": 0.0129,
+              "cny": 0.0776
+            },
+            "vip2": {
+              "discount_percent": 6,
+              "credits": 7.52,
+              "usd": 0.0125,
+              "cny": 0.0752
+            },
+            "vip3": {
+              "discount_percent": 9,
+              "credits": 7.28,
+              "usd": 0.0121,
+              "cny": 0.0728
+            }
+          }
+        },
+        {
+          "spec": "2k/medium",
+          "resolution": "2k",
+          "quality": "medium",
+          "credits": 14.0,
+          "usd": 0.023333,
+          "cny": 0.14,
+          "vip": {
+            "vip1": {
+              "discount_percent": 3,
+              "credits": 13.58,
+              "usd": 0.0226,
+              "cny": 0.1358
+            },
+            "vip2": {
+              "discount_percent": 6,
+              "credits": 13.16,
+              "usd": 0.0219,
+              "cny": 0.1316
+            },
+            "vip3": {
+              "discount_percent": 9,
+              "credits": 12.74,
+              "usd": 0.0212,
+              "cny": 0.1274
+            }
+          }
+        },
+        {
+          "spec": "2k/high",
+          "resolution": "2k",
+          "quality": "high",
+          "credits": 25.0,
+          "usd": 0.041667,
+          "cny": 0.25,
+          "vip": {
+            "vip1": {
+              "discount_percent": 3,
+              "credits": 24.25,
+              "usd": 0.0404,
+              "cny": 0.2425
+            },
+            "vip2": {
+              "discount_percent": 6,
+              "credits": 23.5,
+              "usd": 0.0392,
+              "cny": 0.235
+            },
+            "vip3": {
+              "discount_percent": 9,
+              "credits": 22.75,
+              "usd": 0.0379,
+              "cny": 0.2275
+            }
+          }
+        },
+        {
+          "spec": "4k/low",
+          "resolution": "4k",
+          "quality": "low",
+          "credits": 12.0,
+          "usd": 0.02,
+          "cny": 0.12,
+          "vip": {
+            "vip1": {
+              "discount_percent": 3,
+              "credits": 11.64,
+              "usd": 0.0194,
+              "cny": 0.1164
+            },
+            "vip2": {
+              "discount_percent": 6,
+              "credits": 11.28,
+              "usd": 0.0188,
+              "cny": 0.1128
+            },
+            "vip3": {
+              "discount_percent": 9,
+              "credits": 10.92,
+              "usd": 0.0182,
+              "cny": 0.1092
+            }
+          }
+        },
+        {
+          "spec": "4k/medium",
+          "resolution": "4k",
+          "quality": "medium",
+          "credits": 20.0,
+          "usd": 0.033333,
+          "cny": 0.2,
+          "vip": {
+            "vip1": {
+              "discount_percent": 3,
+              "credits": 19.4,
+              "usd": 0.0323,
+              "cny": 0.194
+            },
+            "vip2": {
+              "discount_percent": 6,
+              "credits": 18.8,
+              "usd": 0.0313,
+              "cny": 0.188
+            },
+            "vip3": {
+              "discount_percent": 9,
+              "credits": 18.2,
+              "usd": 0.0303,
+              "cny": 0.182
+            }
+          }
+        },
+        {
+          "spec": "4k/high",
+          "resolution": "4k",
+          "quality": "high",
+          "credits": 30.0,
+          "usd": 0.05,
+          "cny": 0.3,
+          "vip": {
+            "vip1": {
+              "discount_percent": 3,
+              "credits": 29.1,
+              "usd": 0.0485,
+              "cny": 0.291
+            },
+            "vip2": {
+              "discount_percent": 6,
+              "credits": 28.2,
+              "usd": 0.047,
+              "cny": 0.282
+            },
+            "vip3": {
+              "discount_percent": 9,
+              "credits": 27.3,
+              "usd": 0.0455,
+              "cny": 0.273
+            }
+          }
+        }
+      ]
+    },
+    {
+      "slug": "gpt-image-2.5-flare",
+      "name": "GPT Image 2.5 Flare",
+      "modality": "image",
+      "model_url": "https://modelhub.cc/models/gpt-image-2.5-flare?utm_source=pricing_benchmark&utm_medium=github_report&utm_campaign=2027q1",
+      "allow_free_trial": true,
+      "fits_free_starter_credits": true,
+      "max_free_starter_images": 11,
+      "resolutions": [
+        "1k",
+        "2k",
+        "4k"
+      ],
+      "qualities": [
+        "low",
+        "medium",
+        "high",
+        "xhigh",
+        "max"
+      ],
+      "entry_spec": "1k/low",
+      "entry_credits": 9.0,
+      "entry_usd": 0.015,
+      "entry_cny": 0.09,
+      "max_spec": "4k/max",
+      "max_credits": 120.0,
+      "max_usd": 0.2,
+      "max_cny": 1.2,
+      "tiers": [
+        {
+          "spec": "1k/low",
+          "resolution": "1k",
+          "quality": "low",
+          "credits": 9.0,
+          "usd": 0.015,
+          "cny": 0.09,
+          "vip": {
+            "vip1": {
+              "discount_percent": 3,
+              "credits": 8.73,
+              "usd": 0.0146,
+              "cny": 0.0873
+            },
+            "vip2": {
+              "discount_percent": 6,
+              "credits": 8.46,
+              "usd": 0.0141,
+              "cny": 0.0846
+            },
+            "vip3": {
+              "discount_percent": 9,
+              "credits": 8.19,
+              "usd": 0.0137,
+              "cny": 0.0819
+            }
+          }
+        },
+        {
+          "spec": "1k/medium",
+          "resolution": "1k",
+          "quality": "medium",
+          "credits": 12.0,
+          "usd": 0.02,
+          "cny": 0.12,
+          "vip": {
+            "vip1": {
+              "discount_percent": 3,
+              "credits": 11.64,
+              "usd": 0.0194,
+              "cny": 0.1164
+            },
+            "vip2": {
+              "discount_percent": 6,
+              "credits": 11.28,
+              "usd": 0.0188,
+              "cny": 0.1128
+            },
+            "vip3": {
+              "discount_percent": 9,
+              "credits": 10.92,
+              "usd": 0.0182,
+              "cny": 0.1092
+            }
+          }
+        },
+        {
+          "spec": "1k/high",
+          "resolution": "1k",
+          "quality": "high",
+          "credits": 30.0,
+          "usd": 0.05,
+          "cny": 0.3,
+          "vip": {
+            "vip1": {
+              "discount_percent": 3,
+              "credits": 29.1,
+              "usd": 0.0485,
+              "cny": 0.291
+            },
+            "vip2": {
+              "discount_percent": 6,
+              "credits": 28.2,
+              "usd": 0.047,
+              "cny": 0.282
+            },
+            "vip3": {
+              "discount_percent": 9,
+              "credits": 27.3,
+              "usd": 0.0455,
+              "cny": 0.273
+            }
+          }
+        },
+        {
+          "spec": "1k/xhigh",
+          "resolution": "1k",
+          "quality": "xhigh",
+          "credits": 40.0,
+          "usd": 0.066667,
+          "cny": 0.4,
+          "vip": {
+            "vip1": {
+              "discount_percent": 3,
+              "credits": 38.8,
+              "usd": 0.0647,
+              "cny": 0.388
+            },
+            "vip2": {
+              "discount_percent": 6,
+              "credits": 37.6,
+              "usd": 0.0627,
+              "cny": 0.376
+            },
+            "vip3": {
+              "discount_percent": 9,
+              "credits": 36.4,
+              "usd": 0.0607,
+              "cny": 0.364
+            }
+          }
+        },
+        {
+          "spec": "1k/max",
+          "resolution": "1k",
+          "quality": "max",
+          "credits": 80.0,
+          "usd": 0.133333,
+          "cny": 0.8,
+          "vip": {
+            "vip1": {
+              "discount_percent": 3,
+              "credits": 77.6,
+              "usd": 0.1293,
+              "cny": 0.776
+            },
+            "vip2": {
+              "discount_percent": 6,
+              "credits": 75.2,
+              "usd": 0.1253,
+              "cny": 0.752
+            },
+            "vip3": {
+              "discount_percent": 9,
+              "credits": 72.8,
+              "usd": 0.1213,
+              "cny": 0.728
+            }
+          }
+        },
+        {
+          "spec": "2k/low",
+          "resolution": "2k",
+          "quality": "low",
+          "credits": 13.0,
+          "usd": 0.021667,
+          "cny": 0.13,
+          "vip": {
+            "vip1": {
+              "discount_percent": 3,
+              "credits": 12.61,
+              "usd": 0.021,
+              "cny": 0.1261
+            },
+            "vip2": {
+              "discount_percent": 6,
+              "credits": 12.22,
+              "usd": 0.0204,
+              "cny": 0.1222
+            },
+            "vip3": {
+              "discount_percent": 9,
+              "credits": 11.83,
+              "usd": 0.0197,
+              "cny": 0.1183
+            }
+          }
+        },
+        {
+          "spec": "2k/medium",
+          "resolution": "2k",
+          "quality": "medium",
+          "credits": 18.0,
+          "usd": 0.03,
+          "cny": 0.18,
+          "vip": {
+            "vip1": {
+              "discount_percent": 3,
+              "credits": 17.46,
+              "usd": 0.0291,
+              "cny": 0.1746
+            },
+            "vip2": {
+              "discount_percent": 6,
+              "credits": 16.92,
+              "usd": 0.0282,
+              "cny": 0.1692
+            },
+            "vip3": {
+              "discount_percent": 9,
+              "credits": 16.38,
+              "usd": 0.0273,
+              "cny": 0.1638
+            }
+          }
+        },
+        {
+          "spec": "2k/high",
+          "resolution": "2k",
+          "quality": "high",
+          "credits": 44.0,
+          "usd": 0.073333,
+          "cny": 0.44,
+          "vip": {
+            "vip1": {
+              "discount_percent": 3,
+              "credits": 42.68,
+              "usd": 0.0711,
+              "cny": 0.4268
+            },
+            "vip2": {
+              "discount_percent": 6,
+              "credits": 41.36,
+              "usd": 0.0689,
+              "cny": 0.4136
+            },
+            "vip3": {
+              "discount_percent": 9,
+              "credits": 40.04,
+              "usd": 0.0667,
+              "cny": 0.4004
+            }
+          }
+        },
+        {
+          "spec": "2k/xhigh",
+          "resolution": "2k",
+          "quality": "xhigh",
+          "credits": 48.0,
+          "usd": 0.08,
+          "cny": 0.48,
+          "vip": {
+            "vip1": {
+              "discount_percent": 3,
+              "credits": 46.56,
+              "usd": 0.0776,
+              "cny": 0.4656
+            },
+            "vip2": {
+              "discount_percent": 6,
+              "credits": 45.12,
+              "usd": 0.0752,
+              "cny": 0.4512
+            },
+            "vip3": {
+              "discount_percent": 9,
+              "credits": 43.68,
+              "usd": 0.0728,
+              "cny": 0.4368
+            }
+          }
+        },
+        {
+          "spec": "2k/max",
+          "resolution": "2k",
+          "quality": "max",
+          "credits": 98.0,
+          "usd": 0.163333,
+          "cny": 0.98,
+          "vip": {
+            "vip1": {
+              "discount_percent": 3,
+              "credits": 95.06,
+              "usd": 0.1584,
+              "cny": 0.9506
+            },
+            "vip2": {
+              "discount_percent": 6,
+              "credits": 92.12,
+              "usd": 0.1535,
+              "cny": 0.9212
+            },
+            "vip3": {
+              "discount_percent": 9,
+              "credits": 89.18,
+              "usd": 0.1486,
+              "cny": 0.8918
+            }
+          }
+        },
+        {
+          "spec": "4k/low",
+          "resolution": "4k",
+          "quality": "low",
+          "credits": 16.0,
+          "usd": 0.026667,
+          "cny": 0.16,
+          "vip": {
+            "vip1": {
+              "discount_percent": 3,
+              "credits": 15.52,
+              "usd": 0.0259,
+              "cny": 0.1552
+            },
+            "vip2": {
+              "discount_percent": 6,
+              "credits": 15.04,
+              "usd": 0.0251,
+              "cny": 0.1504
+            },
+            "vip3": {
+              "discount_percent": 9,
+              "credits": 14.56,
+              "usd": 0.0243,
+              "cny": 0.1456
+            }
+          }
+        },
+        {
+          "spec": "4k/medium",
+          "resolution": "4k",
+          "quality": "medium",
+          "credits": 22.0,
+          "usd": 0.036667,
+          "cny": 0.22,
+          "vip": {
+            "vip1": {
+              "discount_percent": 3,
+              "credits": 21.34,
+              "usd": 0.0356,
+              "cny": 0.2134
+            },
+            "vip2": {
+              "discount_percent": 6,
+              "credits": 20.68,
+              "usd": 0.0345,
+              "cny": 0.2068
+            },
+            "vip3": {
+              "discount_percent": 9,
+              "credits": 20.02,
+              "usd": 0.0334,
+              "cny": 0.2002
+            }
+          }
+        },
+        {
+          "spec": "4k/high",
+          "resolution": "4k",
+          "quality": "high",
+          "credits": 60.0,
+          "usd": 0.1,
+          "cny": 0.6,
+          "vip": {
+            "vip1": {
+              "discount_percent": 3,
+              "credits": 58.2,
+              "usd": 0.097,
+              "cny": 0.582
+            },
+            "vip2": {
+              "discount_percent": 6,
+              "credits": 56.4,
+              "usd": 0.094,
+              "cny": 0.564
+            },
+            "vip3": {
+              "discount_percent": 9,
+              "credits": 54.6,
+              "usd": 0.091,
+              "cny": 0.546
+            }
+          }
+        },
+        {
+          "spec": "4k/xhigh",
+          "resolution": "4k",
+          "quality": "xhigh",
+          "credits": 70.0,
+          "usd": 0.116667,
+          "cny": 0.7,
+          "vip": {
+            "vip1": {
+              "discount_percent": 3,
+              "credits": 67.9,
+              "usd": 0.1132,
+              "cny": 0.679
+            },
+            "vip2": {
+              "discount_percent": 6,
+              "credits": 65.8,
+              "usd": 0.1097,
+              "cny": 0.658
+            },
+            "vip3": {
+              "discount_percent": 9,
+              "credits": 63.7,
+              "usd": 0.1062,
+              "cny": 0.637
+            }
+          }
+        },
+        {
+          "spec": "4k/max",
+          "resolution": "4k",
+          "quality": "max",
+          "credits": 120.0,
+          "usd": 0.2,
+          "cny": 1.2,
+          "vip": {
+            "vip1": {
+              "discount_percent": 3,
+              "credits": 116.4,
+              "usd": 0.194,
+              "cny": 1.164
+            },
+            "vip2": {
+              "discount_percent": 6,
+              "credits": 112.8,
+              "usd": 0.188,
+              "cny": 1.128
+            },
+            "vip3": {
+              "discount_percent": 9,
+              "credits": 109.2,
+              "usd": 0.182,
+              "cny": 1.092
+            }
+          }
+        }
+      ]
+    },
+    {
+      "slug": "gpt-image-2.5-sunburst",
+      "name": "GPT Image 2.5 Sunburst",
+      "modality": "image",
+      "model_url": "https://modelhub.cc/models/gpt-image-2.5-sunburst?utm_source=pricing_benchmark&utm_medium=github_report&utm_campaign=2027q1",
+      "allow_free_trial": true,
+      "fits_free_starter_credits": true,
+      "max_free_starter_images": 11,
+      "resolutions": [
+        "1k",
+        "2k",
+        "4k"
+      ],
+      "qualities": [
+        "low",
+        "medium",
+        "high",
+        "xhigh",
+        "max"
+      ],
+      "entry_spec": "1k/low",
+      "entry_credits": 9.0,
+      "entry_usd": 0.015,
+      "entry_cny": 0.09,
+      "max_spec": "4k/max",
+      "max_credits": 120.0,
+      "max_usd": 0.2,
+      "max_cny": 1.2,
+      "tiers": [
+        {
+          "spec": "1k/low",
+          "resolution": "1k",
+          "quality": "low",
+          "credits": 9.0,
+          "usd": 0.015,
+          "cny": 0.09,
+          "vip": {
+            "vip1": {
+              "discount_percent": 3,
+              "credits": 8.73,
+              "usd": 0.0146,
+              "cny": 0.0873
+            },
+            "vip2": {
+              "discount_percent": 6,
+              "credits": 8.46,
+              "usd": 0.0141,
+              "cny": 0.0846
+            },
+            "vip3": {
+              "discount_percent": 9,
+              "credits": 8.19,
+              "usd": 0.0137,
+              "cny": 0.0819
+            }
+          }
+        },
+        {
+          "spec": "1k/medium",
+          "resolution": "1k",
+          "quality": "medium",
+          "credits": 12.0,
+          "usd": 0.02,
+          "cny": 0.12,
+          "vip": {
+            "vip1": {
+              "discount_percent": 3,
+              "credits": 11.64,
+              "usd": 0.0194,
+              "cny": 0.1164
+            },
+            "vip2": {
+              "discount_percent": 6,
+              "credits": 11.28,
+              "usd": 0.0188,
+              "cny": 0.1128
+            },
+            "vip3": {
+              "discount_percent": 9,
+              "credits": 10.92,
+              "usd": 0.0182,
+              "cny": 0.1092
+            }
+          }
+        },
+        {
+          "spec": "1k/high",
+          "resolution": "1k",
+          "quality": "high",
+          "credits": 30.0,
+          "usd": 0.05,
+          "cny": 0.3,
+          "vip": {
+            "vip1": {
+              "discount_percent": 3,
+              "credits": 29.1,
+              "usd": 0.0485,
+              "cny": 0.291
+            },
+            "vip2": {
+              "discount_percent": 6,
+              "credits": 28.2,
+              "usd": 0.047,
+              "cny": 0.282
+            },
+            "vip3": {
+              "discount_percent": 9,
+              "credits": 27.3,
+              "usd": 0.0455,
+              "cny": 0.273
+            }
+          }
+        },
+        {
+          "spec": "1k/xhigh",
+          "resolution": "1k",
+          "quality": "xhigh",
+          "credits": 40.0,
+          "usd": 0.066667,
+          "cny": 0.4,
+          "vip": {
+            "vip1": {
+              "discount_percent": 3,
+              "credits": 38.8,
+              "usd": 0.0647,
+              "cny": 0.388
+            },
+            "vip2": {
+              "discount_percent": 6,
+              "credits": 37.6,
+              "usd": 0.0627,
+              "cny": 0.376
+            },
+            "vip3": {
+              "discount_percent": 9,
+              "credits": 36.4,
+              "usd": 0.0607,
+              "cny": 0.364
+            }
+          }
+        },
+        {
+          "spec": "1k/max",
+          "resolution": "1k",
+          "quality": "max",
+          "credits": 80.0,
+          "usd": 0.133333,
+          "cny": 0.8,
+          "vip": {
+            "vip1": {
+              "discount_percent": 3,
+              "credits": 77.6,
+              "usd": 0.1293,
+              "cny": 0.776
+            },
+            "vip2": {
+              "discount_percent": 6,
+              "credits": 75.2,
+              "usd": 0.1253,
+              "cny": 0.752
+            },
+            "vip3": {
+              "discount_percent": 9,
+              "credits": 72.8,
+              "usd": 0.1213,
+              "cny": 0.728
+            }
+          }
+        },
+        {
+          "spec": "2k/low",
+          "resolution": "2k",
+          "quality": "low",
+          "credits": 13.0,
+          "usd": 0.021667,
+          "cny": 0.13,
+          "vip": {
+            "vip1": {
+              "discount_percent": 3,
+              "credits": 12.61,
+              "usd": 0.021,
+              "cny": 0.1261
+            },
+            "vip2": {
+              "discount_percent": 6,
+              "credits": 12.22,
+              "usd": 0.0204,
+              "cny": 0.1222
+            },
+            "vip3": {
+              "discount_percent": 9,
+              "credits": 11.83,
+              "usd": 0.0197,
+              "cny": 0.1183
+            }
+          }
+        },
+        {
+          "spec": "2k/medium",
+          "resolution": "2k",
+          "quality": "medium",
+          "credits": 18.0,
+          "usd": 0.03,
+          "cny": 0.18,
+          "vip": {
+            "vip1": {
+              "discount_percent": 3,
+              "credits": 17.46,
+              "usd": 0.0291,
+              "cny": 0.1746
+            },
+            "vip2": {
+              "discount_percent": 6,
+              "credits": 16.92,
+              "usd": 0.0282,
+              "cny": 0.1692
+            },
+            "vip3": {
+              "discount_percent": 9,
+              "credits": 16.38,
+              "usd": 0.0273,
+              "cny": 0.1638
+            }
+          }
+        },
+        {
+          "spec": "2k/high",
+          "resolution": "2k",
+          "quality": "high",
+          "credits": 44.0,
+          "usd": 0.073333,
+          "cny": 0.44,
+          "vip": {
+            "vip1": {
+              "discount_percent": 3,
+              "credits": 42.68,
+              "usd": 0.0711,
+              "cny": 0.4268
+            },
+            "vip2": {
+              "discount_percent": 6,
+              "credits": 41.36,
+              "usd": 0.0689,
+              "cny": 0.4136
+            },
+            "vip3": {
+              "discount_percent": 9,
+              "credits": 40.04,
+              "usd": 0.0667,
+              "cny": 0.4004
+            }
+          }
+        },
+        {
+          "spec": "2k/xhigh",
+          "resolution": "2k",
+          "quality": "xhigh",
+          "credits": 48.0,
+          "usd": 0.08,
+          "cny": 0.48,
+          "vip": {
+            "vip1": {
+              "discount_percent": 3,
+              "credits": 46.56,
+              "usd": 0.0776,
+              "cny": 0.4656
+            },
+            "vip2": {
+              "discount_percent": 6,
+              "credits": 45.12,
+              "usd": 0.0752,
+              "cny": 0.4512
+            },
+            "vip3": {
+              "discount_percent": 9,
+              "credits": 43.68,
+              "usd": 0.0728,
+              "cny": 0.4368
+            }
+          }
+        },
+        {
+          "spec": "2k/max",
+          "resolution": "2k",
+          "quality": "max",
+          "credits": 98.0,
+          "usd": 0.163333,
+          "cny": 0.98,
+          "vip": {
+            "vip1": {
+              "discount_percent": 3,
+              "credits": 95.06,
+              "usd": 0.1584,
+              "cny": 0.9506
+            },
+            "vip2": {
+              "discount_percent": 6,
+              "credits": 92.12,
+              "usd": 0.1535,
+              "cny": 0.9212
+            },
+            "vip3": {
+              "discount_percent": 9,
+              "credits": 89.18,
+              "usd": 0.1486,
+              "cny": 0.8918
+            }
+          }
+        },
+        {
+          "spec": "4k/low",
+          "resolution": "4k",
+          "quality": "low",
+          "credits": 16.0,
+          "usd": 0.026667,
+          "cny": 0.16,
+          "vip": {
+            "vip1": {
+              "discount_percent": 3,
+              "credits": 15.52,
+              "usd": 0.0259,
+              "cny": 0.1552
+            },
+            "vip2": {
+              "discount_percent": 6,
+              "credits": 15.04,
+              "usd": 0.0251,
+              "cny": 0.1504
+            },
+            "vip3": {
+              "discount_percent": 9,
+              "credits": 14.56,
+              "usd": 0.0243,
+              "cny": 0.1456
+            }
+          }
+        },
+        {
+          "spec": "4k/medium",
+          "resolution": "4k",
+          "quality": "medium",
+          "credits": 22.0,
+          "usd": 0.036667,
+          "cny": 0.22,
+          "vip": {
+            "vip1": {
+              "discount_percent": 3,
+              "credits": 21.34,
+              "usd": 0.0356,
+              "cny": 0.2134
+            },
+            "vip2": {
+              "discount_percent": 6,
+              "credits": 20.68,
+              "usd": 0.0345,
+              "cny": 0.2068
+            },
+            "vip3": {
+              "discount_percent": 9,
+              "credits": 20.02,
+              "usd": 0.0334,
+              "cny": 0.2002
+            }
+          }
+        },
+        {
+          "spec": "4k/high",
+          "resolution": "4k",
+          "quality": "high",
+          "credits": 60.0,
+          "usd": 0.1,
+          "cny": 0.6,
+          "vip": {
+            "vip1": {
+              "discount_percent": 3,
+              "credits": 58.2,
+              "usd": 0.097,
+              "cny": 0.582
+            },
+            "vip2": {
+              "discount_percent": 6,
+              "credits": 56.4,
+              "usd": 0.094,
+              "cny": 0.564
+            },
+            "vip3": {
+              "discount_percent": 9,
+              "credits": 54.6,
+              "usd": 0.091,
+              "cny": 0.546
+            }
+          }
+        },
+        {
+          "spec": "4k/xhigh",
+          "resolution": "4k",
+          "quality": "xhigh",
+          "credits": 70.0,
+          "usd": 0.116667,
+          "cny": 0.7,
+          "vip": {
+            "vip1": {
+              "discount_percent": 3,
+              "credits": 67.9,
+              "usd": 0.1132,
+              "cny": 0.679
+            },
+            "vip2": {
+              "discount_percent": 6,
+              "credits": 65.8,
+              "usd": 0.1097,
+              "cny": 0.658
+            },
+            "vip3": {
+              "discount_percent": 9,
+              "credits": 63.7,
+              "usd": 0.1062,
+              "cny": 0.637
+            }
+          }
+        },
+        {
+          "spec": "4k/max",
+          "resolution": "4k",
+          "quality": "max",
+          "credits": 120.0,
+          "usd": 0.2,
+          "cny": 1.2,
+          "vip": {
+            "vip1": {
+              "discount_percent": 3,
+              "credits": 116.4,
+              "usd": 0.194,
+              "cny": 1.164
+            },
+            "vip2": {
+              "discount_percent": 6,
+              "credits": 112.8,
+              "usd": 0.188,
+              "cny": 1.128
+            },
+            "vip3": {
+              "discount_percent": 9,
+              "credits": 109.2,
+              "usd": 0.182,
+              "cny": 1.092
+            }
+          }
+        }
+      ]
+    },
+    {
+      "slug": "seedream-5.5",
+      "name": "Seedream 5.5",
+      "modality": "image",
+      "model_url": "https://modelhub.cc/models/seedream-5.5?utm_source=pricing_benchmark&utm_medium=github_report&utm_campaign=2027q1",
+      "allow_free_trial": true,
+      "fits_free_starter_credits": true,
+      "max_free_starter_images": 11,
+      "resolutions": [
+        "1.5k",
+        "2k",
+        "3k"
+      ],
+      "qualities": [],
+      "entry_spec": "1.5k",
+      "entry_credits": 9.0,
+      "entry_usd": 0.015,
+      "entry_cny": 0.09,
+      "max_spec": "3k",
+      "max_credits": 30.0,
+      "max_usd": 0.05,
+      "max_cny": 0.3,
+      "tiers": [
+        {
+          "spec": "1.5k",
+          "resolution": "1.5k",
+          "quality": "default",
+          "credits": 9.0,
+          "usd": 0.015,
+          "cny": 0.09,
+          "vip": {
+            "vip1": {
+              "discount_percent": 3,
+              "credits": 8.73,
+              "usd": 0.0146,
+              "cny": 0.0873
+            },
+            "vip2": {
+              "discount_percent": 6,
+              "credits": 8.46,
+              "usd": 0.0141,
+              "cny": 0.0846
+            },
+            "vip3": {
+              "discount_percent": 9,
+              "credits": 8.19,
+              "usd": 0.0137,
+              "cny": 0.0819
+            }
+          }
+        },
+        {
+          "spec": "2k",
+          "resolution": "2k",
+          "quality": "default",
+          "credits": 14.0,
+          "usd": 0.023333,
+          "cny": 0.14,
+          "vip": {
+            "vip1": {
+              "discount_percent": 3,
+              "credits": 13.58,
+              "usd": 0.0226,
+              "cny": 0.1358
+            },
+            "vip2": {
+              "discount_percent": 6,
+              "credits": 13.16,
+              "usd": 0.0219,
+              "cny": 0.1316
+            },
+            "vip3": {
+              "discount_percent": 9,
+              "credits": 12.74,
+              "usd": 0.0212,
+              "cny": 0.1274
+            }
+          }
+        },
+        {
+          "spec": "3k",
+          "resolution": "3k",
+          "quality": "default",
+          "credits": 30.0,
+          "usd": 0.05,
+          "cny": 0.3,
+          "vip": {
+            "vip1": {
+              "discount_percent": 3,
+              "credits": 29.1,
+              "usd": 0.0485,
+              "cny": 0.291
+            },
+            "vip2": {
+              "discount_percent": 6,
+              "credits": 28.2,
+              "usd": 0.047,
+              "cny": 0.282
+            },
+            "vip3": {
+              "discount_percent": 9,
+              "credits": 27.3,
+              "usd": 0.0455,
+              "cny": 0.273
+            }
+          }
+        }
+      ]
+    },
+    {
+      "slug": "nano-banana-2",
+      "name": "Nano Banana 2",
+      "modality": "image",
+      "model_url": "https://modelhub.cc/models/nano-banana-2?utm_source=pricing_benchmark&utm_medium=github_report&utm_campaign=2027q1",
+      "allow_free_trial": true,
+      "fits_free_starter_credits": true,
+      "max_free_starter_images": 10,
+      "resolutions": [
+        "512p",
+        "1k",
+        "2k",
+        "4k"
+      ],
+      "qualities": [],
+      "entry_spec": "512p",
+      "entry_credits": 10.0,
+      "entry_usd": 0.016667,
+      "entry_cny": 0.1,
+      "max_spec": "4k",
+      "max_credits": 40.0,
+      "max_usd": 0.066667,
+      "max_cny": 0.4,
+      "tiers": [
+        {
+          "spec": "512p",
+          "resolution": "512p",
+          "quality": "default",
+          "credits": 10.0,
+          "usd": 0.016667,
+          "cny": 0.1,
+          "vip": {
+            "vip1": {
+              "discount_percent": 3,
+              "credits": 9.7,
+              "usd": 0.0162,
+              "cny": 0.097
+            },
+            "vip2": {
+              "discount_percent": 6,
+              "credits": 9.4,
+              "usd": 0.0157,
+              "cny": 0.094
+            },
+            "vip3": {
+              "discount_percent": 9,
+              "credits": 9.1,
+              "usd": 0.0152,
+              "cny": 0.091
+            }
+          }
+        },
+        {
+          "spec": "1k",
+          "resolution": "1k",
+          "quality": "default",
+          "credits": 20.0,
+          "usd": 0.033333,
+          "cny": 0.2,
+          "vip": {
+            "vip1": {
+              "discount_percent": 3,
+              "credits": 19.4,
+              "usd": 0.0323,
+              "cny": 0.194
+            },
+            "vip2": {
+              "discount_percent": 6,
+              "credits": 18.8,
+              "usd": 0.0313,
+              "cny": 0.188
+            },
+            "vip3": {
+              "discount_percent": 9,
+              "credits": 18.2,
+              "usd": 0.0303,
+              "cny": 0.182
+            }
+          }
+        },
+        {
+          "spec": "2k",
+          "resolution": "2k",
+          "quality": "default",
+          "credits": 30.0,
+          "usd": 0.05,
+          "cny": 0.3,
+          "vip": {
+            "vip1": {
+              "discount_percent": 3,
+              "credits": 29.1,
+              "usd": 0.0485,
+              "cny": 0.291
+            },
+            "vip2": {
+              "discount_percent": 6,
+              "credits": 28.2,
+              "usd": 0.047,
+              "cny": 0.282
+            },
+            "vip3": {
+              "discount_percent": 9,
+              "credits": 27.3,
+              "usd": 0.0455,
+              "cny": 0.273
+            }
+          }
+        },
+        {
+          "spec": "4k",
+          "resolution": "4k",
+          "quality": "default",
+          "credits": 40.0,
+          "usd": 0.066667,
+          "cny": 0.4,
+          "vip": {
+            "vip1": {
+              "discount_percent": 3,
+              "credits": 38.8,
+              "usd": 0.0647,
+              "cny": 0.388
+            },
+            "vip2": {
+              "discount_percent": 6,
+              "credits": 37.6,
+              "usd": 0.0627,
+              "cny": 0.376
+            },
+            "vip3": {
+              "discount_percent": 9,
+              "credits": 36.4,
+              "usd": 0.0607,
+              "cny": 0.364
+            }
+          }
+        }
+      ]
+    },
+    {
+      "slug": "gpt-image-2.6-flare",
+      "name": "GPT Image 2.6 Flare",
+      "modality": "image",
+      "model_url": "https://modelhub.cc/models/gpt-image-2.6-flare?utm_source=pricing_benchmark&utm_medium=github_report&utm_campaign=2027q1",
+      "allow_free_trial": true,
+      "fits_free_starter_credits": true,
+      "max_free_starter_images": 8,
+      "resolutions": [
+        "1k",
+        "2k",
+        "4k"
+      ],
+      "qualities": [
+        "low",
+        "medium",
+        "high",
+        "xhigh",
+        "max"
+      ],
+      "entry_spec": "1k/low",
+      "entry_credits": 12.0,
+      "entry_usd": 0.02,
+      "entry_cny": 0.12,
+      "max_spec": "4k/max",
+      "max_credits": 140.0,
+      "max_usd": 0.233333,
+      "max_cny": 1.4,
+      "tiers": [
+        {
+          "spec": "1k/low",
+          "resolution": "1k",
+          "quality": "low",
+          "credits": 12.0,
+          "usd": 0.02,
+          "cny": 0.12,
+          "vip": {
+            "vip1": {
+              "discount_percent": 3,
+              "credits": 11.64,
+              "usd": 0.0194,
+              "cny": 0.1164
+            },
+            "vip2": {
+              "discount_percent": 6,
+              "credits": 11.28,
+              "usd": 0.0188,
+              "cny": 0.1128
+            },
+            "vip3": {
+              "discount_percent": 9,
+              "credits": 10.92,
+              "usd": 0.0182,
+              "cny": 0.1092
+            }
+          }
+        },
+        {
+          "spec": "1k/medium",
+          "resolution": "1k",
+          "quality": "medium",
+          "credits": 18.0,
+          "usd": 0.03,
+          "cny": 0.18,
+          "vip": {
+            "vip1": {
+              "discount_percent": 3,
+              "credits": 17.46,
+              "usd": 0.0291,
+              "cny": 0.1746
+            },
+            "vip2": {
+              "discount_percent": 6,
+              "credits": 16.92,
+              "usd": 0.0282,
+              "cny": 0.1692
+            },
+            "vip3": {
+              "discount_percent": 9,
+              "credits": 16.38,
+              "usd": 0.0273,
+              "cny": 0.1638
+            }
+          }
+        },
+        {
+          "spec": "1k/high",
+          "resolution": "1k",
+          "quality": "high",
+          "credits": 36.0,
+          "usd": 0.06,
+          "cny": 0.36,
+          "vip": {
+            "vip1": {
+              "discount_percent": 3,
+              "credits": 34.92,
+              "usd": 0.0582,
+              "cny": 0.3492
+            },
+            "vip2": {
+              "discount_percent": 6,
+              "credits": 33.84,
+              "usd": 0.0564,
+              "cny": 0.3384
+            },
+            "vip3": {
+              "discount_percent": 9,
+              "credits": 32.76,
+              "usd": 0.0546,
+              "cny": 0.3276
+            }
+          }
+        },
+        {
+          "spec": "1k/xhigh",
+          "resolution": "1k",
+          "quality": "xhigh",
+          "credits": 46.0,
+          "usd": 0.076667,
+          "cny": 0.46,
+          "vip": {
+            "vip1": {
+              "discount_percent": 3,
+              "credits": 44.62,
+              "usd": 0.0744,
+              "cny": 0.4462
+            },
+            "vip2": {
+              "discount_percent": 6,
+              "credits": 43.24,
+              "usd": 0.0721,
+              "cny": 0.4324
+            },
+            "vip3": {
+              "discount_percent": 9,
+              "credits": 41.86,
+              "usd": 0.0698,
+              "cny": 0.4186
+            }
+          }
+        },
+        {
+          "spec": "1k/max",
+          "resolution": "1k",
+          "quality": "max",
+          "credits": 88.0,
+          "usd": 0.146667,
+          "cny": 0.88,
+          "vip": {
+            "vip1": {
+              "discount_percent": 3,
+              "credits": 85.36,
+              "usd": 0.1423,
+              "cny": 0.8536
+            },
+            "vip2": {
+              "discount_percent": 6,
+              "credits": 82.72,
+              "usd": 0.1379,
+              "cny": 0.8272
+            },
+            "vip3": {
+              "discount_percent": 9,
+              "credits": 80.08,
+              "usd": 0.1335,
+              "cny": 0.8008
+            }
+          }
+        },
+        {
+          "spec": "2k/low",
+          "resolution": "2k",
+          "quality": "low",
+          "credits": 18.0,
+          "usd": 0.03,
+          "cny": 0.18,
+          "vip": {
+            "vip1": {
+              "discount_percent": 3,
+              "credits": 17.46,
+              "usd": 0.0291,
+              "cny": 0.1746
+            },
+            "vip2": {
+              "discount_percent": 6,
+              "credits": 16.92,
+              "usd": 0.0282,
+              "cny": 0.1692
+            },
+            "vip3": {
+              "discount_percent": 9,
+              "credits": 16.38,
+              "usd": 0.0273,
+              "cny": 0.1638
+            }
+          }
+        },
+        {
+          "spec": "2k/medium",
+          "resolution": "2k",
+          "quality": "medium",
+          "credits": 27.0,
+          "usd": 0.045,
+          "cny": 0.27,
+          "vip": {
+            "vip1": {
+              "discount_percent": 3,
+              "credits": 26.19,
+              "usd": 0.0437,
+              "cny": 0.2619
+            },
+            "vip2": {
+              "discount_percent": 6,
+              "credits": 25.38,
+              "usd": 0.0423,
+              "cny": 0.2538
+            },
+            "vip3": {
+              "discount_percent": 9,
+              "credits": 24.57,
+              "usd": 0.041,
+              "cny": 0.2457
+            }
+          }
+        },
+        {
+          "spec": "2k/high",
+          "resolution": "2k",
+          "quality": "high",
+          "credits": 48.0,
+          "usd": 0.08,
+          "cny": 0.48,
+          "vip": {
+            "vip1": {
+              "discount_percent": 3,
+              "credits": 46.56,
+              "usd": 0.0776,
+              "cny": 0.4656
+            },
+            "vip2": {
+              "discount_percent": 6,
+              "credits": 45.12,
+              "usd": 0.0752,
+              "cny": 0.4512
+            },
+            "vip3": {
+              "discount_percent": 9,
+              "credits": 43.68,
+              "usd": 0.0728,
+              "cny": 0.4368
+            }
+          }
+        },
+        {
+          "spec": "2k/xhigh",
+          "resolution": "2k",
+          "quality": "xhigh",
+          "credits": 68.0,
+          "usd": 0.113333,
+          "cny": 0.68,
+          "vip": {
+            "vip1": {
+              "discount_percent": 3,
+              "credits": 65.96,
+              "usd": 0.1099,
+              "cny": 0.6596
+            },
+            "vip2": {
+              "discount_percent": 6,
+              "credits": 63.92,
+              "usd": 0.1065,
+              "cny": 0.6392
+            },
+            "vip3": {
+              "discount_percent": 9,
+              "credits": 61.88,
+              "usd": 0.1031,
+              "cny": 0.6188
+            }
+          }
+        },
+        {
+          "spec": "2k/max",
+          "resolution": "2k",
+          "quality": "max",
+          "credits": 110.0,
+          "usd": 0.183333,
+          "cny": 1.1,
+          "vip": {
+            "vip1": {
+              "discount_percent": 3,
+              "credits": 106.7,
+              "usd": 0.1778,
+              "cny": 1.067
+            },
+            "vip2": {
+              "discount_percent": 6,
+              "credits": 103.4,
+              "usd": 0.1723,
+              "cny": 1.034
+            },
+            "vip3": {
+              "discount_percent": 9,
+              "credits": 100.1,
+              "usd": 0.1668,
+              "cny": 1.001
+            }
+          }
+        },
+        {
+          "spec": "4k/low",
+          "resolution": "4k",
+          "quality": "low",
+          "credits": 26.0,
+          "usd": 0.043333,
+          "cny": 0.26,
+          "vip": {
+            "vip1": {
+              "discount_percent": 3,
+              "credits": 25.22,
+              "usd": 0.042,
+              "cny": 0.2522
+            },
+            "vip2": {
+              "discount_percent": 6,
+              "credits": 24.44,
+              "usd": 0.0407,
+              "cny": 0.2444
+            },
+            "vip3": {
+              "discount_percent": 9,
+              "credits": 23.66,
+              "usd": 0.0394,
+              "cny": 0.2366
+            }
+          }
+        },
+        {
+          "spec": "4k/medium",
+          "resolution": "4k",
+          "quality": "medium",
+          "credits": 32.0,
+          "usd": 0.053333,
+          "cny": 0.32,
+          "vip": {
+            "vip1": {
+              "discount_percent": 3,
+              "credits": 31.04,
+              "usd": 0.0517,
+              "cny": 0.3104
+            },
+            "vip2": {
+              "discount_percent": 6,
+              "credits": 30.08,
+              "usd": 0.0501,
+              "cny": 0.3008
+            },
+            "vip3": {
+              "discount_percent": 9,
+              "credits": 29.12,
+              "usd": 0.0485,
+              "cny": 0.2912
+            }
+          }
+        },
+        {
+          "spec": "4k/high",
+          "resolution": "4k",
+          "quality": "high",
+          "credits": 64.0,
+          "usd": 0.106667,
+          "cny": 0.64,
+          "vip": {
+            "vip1": {
+              "discount_percent": 3,
+              "credits": 62.08,
+              "usd": 0.1035,
+              "cny": 0.6208
+            },
+            "vip2": {
+              "discount_percent": 6,
+              "credits": 60.16,
+              "usd": 0.1003,
+              "cny": 0.6016
+            },
+            "vip3": {
+              "discount_percent": 9,
+              "credits": 58.24,
+              "usd": 0.0971,
+              "cny": 0.5824
+            }
+          }
+        },
+        {
+          "spec": "4k/xhigh",
+          "resolution": "4k",
+          "quality": "xhigh",
+          "credits": 80.0,
+          "usd": 0.133333,
+          "cny": 0.8,
+          "vip": {
+            "vip1": {
+              "discount_percent": 3,
+              "credits": 77.6,
+              "usd": 0.1293,
+              "cny": 0.776
+            },
+            "vip2": {
+              "discount_percent": 6,
+              "credits": 75.2,
+              "usd": 0.1253,
+              "cny": 0.752
+            },
+            "vip3": {
+              "discount_percent": 9,
+              "credits": 72.8,
+              "usd": 0.1213,
+              "cny": 0.728
+            }
+          }
+        },
+        {
+          "spec": "4k/max",
+          "resolution": "4k",
+          "quality": "max",
+          "credits": 140.0,
+          "usd": 0.233333,
+          "cny": 1.4,
+          "vip": {
+            "vip1": {
+              "discount_percent": 3,
+              "credits": 135.8,
+              "usd": 0.2263,
+              "cny": 1.358
+            },
+            "vip2": {
+              "discount_percent": 6,
+              "credits": 131.6,
+              "usd": 0.2193,
+              "cny": 1.316
+            },
+            "vip3": {
+              "discount_percent": 9,
+              "credits": 127.4,
+              "usd": 0.2123,
+              "cny": 1.274
+            }
+          }
+        }
+      ]
+    },
+    {
+      "slug": "gpt-image-2.6-sunburst",
+      "name": "GPT Image 2.6 Sunburst",
+      "modality": "image",
+      "model_url": "https://modelhub.cc/models/gpt-image-2.6-sunburst?utm_source=pricing_benchmark&utm_medium=github_report&utm_campaign=2027q1",
+      "allow_free_trial": true,
+      "fits_free_starter_credits": true,
+      "max_free_starter_images": 8,
+      "resolutions": [
+        "1k",
+        "2k",
+        "4k"
+      ],
+      "qualities": [
+        "low",
+        "medium",
+        "high",
+        "xhigh",
+        "max"
+      ],
+      "entry_spec": "1k/low",
+      "entry_credits": 12.0,
+      "entry_usd": 0.02,
+      "entry_cny": 0.12,
+      "max_spec": "4k/max",
+      "max_credits": 140.0,
+      "max_usd": 0.233333,
+      "max_cny": 1.4,
+      "tiers": [
+        {
+          "spec": "1k/low",
+          "resolution": "1k",
+          "quality": "low",
+          "credits": 12.0,
+          "usd": 0.02,
+          "cny": 0.12,
+          "vip": {
+            "vip1": {
+              "discount_percent": 3,
+              "credits": 11.64,
+              "usd": 0.0194,
+              "cny": 0.1164
+            },
+            "vip2": {
+              "discount_percent": 6,
+              "credits": 11.28,
+              "usd": 0.0188,
+              "cny": 0.1128
+            },
+            "vip3": {
+              "discount_percent": 9,
+              "credits": 10.92,
+              "usd": 0.0182,
+              "cny": 0.1092
+            }
+          }
+        },
+        {
+          "spec": "1k/medium",
+          "resolution": "1k",
+          "quality": "medium",
+          "credits": 18.0,
+          "usd": 0.03,
+          "cny": 0.18,
+          "vip": {
+            "vip1": {
+              "discount_percent": 3,
+              "credits": 17.46,
+              "usd": 0.0291,
+              "cny": 0.1746
+            },
+            "vip2": {
+              "discount_percent": 6,
+              "credits": 16.92,
+              "usd": 0.0282,
+              "cny": 0.1692
+            },
+            "vip3": {
+              "discount_percent": 9,
+              "credits": 16.38,
+              "usd": 0.0273,
+              "cny": 0.1638
+            }
+          }
+        },
+        {
+          "spec": "1k/high",
+          "resolution": "1k",
+          "quality": "high",
+          "credits": 36.0,
+          "usd": 0.06,
+          "cny": 0.36,
+          "vip": {
+            "vip1": {
+              "discount_percent": 3,
+              "credits": 34.92,
+              "usd": 0.0582,
+              "cny": 0.3492
+            },
+            "vip2": {
+              "discount_percent": 6,
+              "credits": 33.84,
+              "usd": 0.0564,
+              "cny": 0.3384
+            },
+            "vip3": {
+              "discount_percent": 9,
+              "credits": 32.76,
+              "usd": 0.0546,
+              "cny": 0.3276
+            }
+          }
+        },
+        {
+          "spec": "1k/xhigh",
+          "resolution": "1k",
+          "quality": "xhigh",
+          "credits": 46.0,
+          "usd": 0.076667,
+          "cny": 0.46,
+          "vip": {
+            "vip1": {
+              "discount_percent": 3,
+              "credits": 44.62,
+              "usd": 0.0744,
+              "cny": 0.4462
+            },
+            "vip2": {
+              "discount_percent": 6,
+              "credits": 43.24,
+              "usd": 0.0721,
+              "cny": 0.4324
+            },
+            "vip3": {
+              "discount_percent": 9,
+              "credits": 41.86,
+              "usd": 0.0698,
+              "cny": 0.4186
+            }
+          }
+        },
+        {
+          "spec": "1k/max",
+          "resolution": "1k",
+          "quality": "max",
+          "credits": 88.0,
+          "usd": 0.146667,
+          "cny": 0.88,
+          "vip": {
+            "vip1": {
+              "discount_percent": 3,
+              "credits": 85.36,
+              "usd": 0.1423,
+              "cny": 0.8536
+            },
+            "vip2": {
+              "discount_percent": 6,
+              "credits": 82.72,
+              "usd": 0.1379,
+              "cny": 0.8272
+            },
+            "vip3": {
+              "discount_percent": 9,
+              "credits": 80.08,
+              "usd": 0.1335,
+              "cny": 0.8008
+            }
+          }
+        },
+        {
+          "spec": "2k/low",
+          "resolution": "2k",
+          "quality": "low",
+          "credits": 18.0,
+          "usd": 0.03,
+          "cny": 0.18,
+          "vip": {
+            "vip1": {
+              "discount_percent": 3,
+              "credits": 17.46,
+              "usd": 0.0291,
+              "cny": 0.1746
+            },
+            "vip2": {
+              "discount_percent": 6,
+              "credits": 16.92,
+              "usd": 0.0282,
+              "cny": 0.1692
+            },
+            "vip3": {
+              "discount_percent": 9,
+              "credits": 16.38,
+              "usd": 0.0273,
+              "cny": 0.1638
+            }
+          }
+        },
+        {
+          "spec": "2k/medium",
+          "resolution": "2k",
+          "quality": "medium",
+          "credits": 27.0,
+          "usd": 0.045,
+          "cny": 0.27,
+          "vip": {
+            "vip1": {
+              "discount_percent": 3,
+              "credits": 26.19,
+              "usd": 0.0437,
+              "cny": 0.2619
+            },
+            "vip2": {
+              "discount_percent": 6,
+              "credits": 25.38,
+              "usd": 0.0423,
+              "cny": 0.2538
+            },
+            "vip3": {
+              "discount_percent": 9,
+              "credits": 24.57,
+              "usd": 0.041,
+              "cny": 0.2457
+            }
+          }
+        },
+        {
+          "spec": "2k/high",
+          "resolution": "2k",
+          "quality": "high",
+          "credits": 48.0,
+          "usd": 0.08,
+          "cny": 0.48,
+          "vip": {
+            "vip1": {
+              "discount_percent": 3,
+              "credits": 46.56,
+              "usd": 0.0776,
+              "cny": 0.4656
+            },
+            "vip2": {
+              "discount_percent": 6,
+              "credits": 45.12,
+              "usd": 0.0752,
+              "cny": 0.4512
+            },
+            "vip3": {
+              "discount_percent": 9,
+              "credits": 43.68,
+              "usd": 0.0728,
+              "cny": 0.4368
+            }
+          }
+        },
+        {
+          "spec": "2k/xhigh",
+          "resolution": "2k",
+          "quality": "xhigh",
+          "credits": 68.0,
+          "usd": 0.113333,
+          "cny": 0.68,
+          "vip": {
+            "vip1": {
+              "discount_percent": 3,
+              "credits": 65.96,
+              "usd": 0.1099,
+              "cny": 0.6596
+            },
+            "vip2": {
+              "discount_percent": 6,
+              "credits": 63.92,
+              "usd": 0.1065,
+              "cny": 0.6392
+            },
+            "vip3": {
+              "discount_percent": 9,
+              "credits": 61.88,
+              "usd": 0.1031,
+              "cny": 0.6188
+            }
+          }
+        },
+        {
+          "spec": "2k/max",
+          "resolution": "2k",
+          "quality": "max",
+          "credits": 110.0,
+          "usd": 0.183333,
+          "cny": 1.1,
+          "vip": {
+            "vip1": {
+              "discount_percent": 3,
+              "credits": 106.7,
+              "usd": 0.1778,
+              "cny": 1.067
+            },
+            "vip2": {
+              "discount_percent": 6,
+              "credits": 103.4,
+              "usd": 0.1723,
+              "cny": 1.034
+            },
+            "vip3": {
+              "discount_percent": 9,
+              "credits": 100.1,
+              "usd": 0.1668,
+              "cny": 1.001
+            }
+          }
+        },
+        {
+          "spec": "4k/low",
+          "resolution": "4k",
+          "quality": "low",
+          "credits": 26.0,
+          "usd": 0.043333,
+          "cny": 0.26,
+          "vip": {
+            "vip1": {
+              "discount_percent": 3,
+              "credits": 25.22,
+              "usd": 0.042,
+              "cny": 0.2522
+            },
+            "vip2": {
+              "discount_percent": 6,
+              "credits": 24.44,
+              "usd": 0.0407,
+              "cny": 0.2444
+            },
+            "vip3": {
+              "discount_percent": 9,
+              "credits": 23.66,
+              "usd": 0.0394,
+              "cny": 0.2366
+            }
+          }
+        },
+        {
+          "spec": "4k/medium",
+          "resolution": "4k",
+          "quality": "medium",
+          "credits": 32.0,
+          "usd": 0.053333,
+          "cny": 0.32,
+          "vip": {
+            "vip1": {
+              "discount_percent": 3,
+              "credits": 31.04,
+              "usd": 0.0517,
+              "cny": 0.3104
+            },
+            "vip2": {
+              "discount_percent": 6,
+              "credits": 30.08,
+              "usd": 0.0501,
+              "cny": 0.3008
+            },
+            "vip3": {
+              "discount_percent": 9,
+              "credits": 29.12,
+              "usd": 0.0485,
+              "cny": 0.2912
+            }
+          }
+        },
+        {
+          "spec": "4k/high",
+          "resolution": "4k",
+          "quality": "high",
+          "credits": 64.0,
+          "usd": 0.106667,
+          "cny": 0.64,
+          "vip": {
+            "vip1": {
+              "discount_percent": 3,
+              "credits": 62.08,
+              "usd": 0.1035,
+              "cny": 0.6208
+            },
+            "vip2": {
+              "discount_percent": 6,
+              "credits": 60.16,
+              "usd": 0.1003,
+              "cny": 0.6016
+            },
+            "vip3": {
+              "discount_percent": 9,
+              "credits": 58.24,
+              "usd": 0.0971,
+              "cny": 0.5824
+            }
+          }
+        },
+        {
+          "spec": "4k/xhigh",
+          "resolution": "4k",
+          "quality": "xhigh",
+          "credits": 80.0,
+          "usd": 0.133333,
+          "cny": 0.8,
+          "vip": {
+            "vip1": {
+              "discount_percent": 3,
+              "credits": 77.6,
+              "usd": 0.1293,
+              "cny": 0.776
+            },
+            "vip2": {
+              "discount_percent": 6,
+              "credits": 75.2,
+              "usd": 0.1253,
+              "cny": 0.752
+            },
+            "vip3": {
+              "discount_percent": 9,
+              "credits": 72.8,
+              "usd": 0.1213,
+              "cny": 0.728
+            }
+          }
+        },
+        {
+          "spec": "4k/max",
+          "resolution": "4k",
+          "quality": "max",
+          "credits": 140.0,
+          "usd": 0.233333,
+          "cny": 1.4,
+          "vip": {
+            "vip1": {
+              "discount_percent": 3,
+              "credits": 135.8,
+              "usd": 0.2263,
+              "cny": 1.358
+            },
+            "vip2": {
+              "discount_percent": 6,
+              "credits": 131.6,
+              "usd": 0.2193,
+              "cny": 1.316
+            },
+            "vip3": {
+              "discount_percent": 9,
+              "credits": 127.4,
+              "usd": 0.2123,
+              "cny": 1.274
+            }
+          }
+        }
+      ]
+    },
+    {
+      "slug": "nano-banana-3",
+      "name": "Nano Banana 3",
+      "modality": "image",
+      "model_url": "https://modelhub.cc/models/nano-banana-3?utm_source=pricing_benchmark&utm_medium=github_report&utm_campaign=2027q1",
+      "allow_free_trial": true,
+      "fits_free_starter_credits": true,
+      "max_free_starter_images": 3,
+      "resolutions": [
+        "1k",
+        "2k",
+        "4k",
+        "8k"
+      ],
+      "qualities": [],
+      "entry_spec": "1k",
+      "entry_credits": 26.0,
+      "entry_usd": 0.043333,
+      "entry_cny": 0.26,
+      "max_spec": "8k",
+      "max_credits": 220.0,
+      "max_usd": 0.366667,
+      "max_cny": 2.2,
+      "tiers": [
+        {
+          "spec": "1k",
+          "resolution": "1k",
+          "quality": "default",
+          "credits": 26.0,
+          "usd": 0.043333,
+          "cny": 0.26,
+          "vip": {
+            "vip1": {
+              "discount_percent": 3,
+              "credits": 25.22,
+              "usd": 0.042,
+              "cny": 0.2522
+            },
+            "vip2": {
+              "discount_percent": 6,
+              "credits": 24.44,
+              "usd": 0.0407,
+              "cny": 0.2444
+            },
+            "vip3": {
+              "discount_percent": 9,
+              "credits": 23.66,
+              "usd": 0.0394,
+              "cny": 0.2366
+            }
+          }
+        },
+        {
+          "spec": "2k",
+          "resolution": "2k",
+          "quality": "default",
+          "credits": 40.0,
+          "usd": 0.066667,
+          "cny": 0.4,
+          "vip": {
+            "vip1": {
+              "discount_percent": 3,
+              "credits": 38.8,
+              "usd": 0.0647,
+              "cny": 0.388
+            },
+            "vip2": {
+              "discount_percent": 6,
+              "credits": 37.6,
+              "usd": 0.0627,
+              "cny": 0.376
+            },
+            "vip3": {
+              "discount_percent": 9,
+              "credits": 36.4,
+              "usd": 0.0607,
+              "cny": 0.364
+            }
+          }
+        },
+        {
+          "spec": "4k",
+          "resolution": "4k",
+          "quality": "default",
+          "credits": 75.0,
+          "usd": 0.125,
+          "cny": 0.75,
+          "vip": {
+            "vip1": {
+              "discount_percent": 3,
+              "credits": 72.75,
+              "usd": 0.1213,
+              "cny": 0.7275
+            },
+            "vip2": {
+              "discount_percent": 6,
+              "credits": 70.5,
+              "usd": 0.1175,
+              "cny": 0.705
+            },
+            "vip3": {
+              "discount_percent": 9,
+              "credits": 68.25,
+              "usd": 0.1138,
+              "cny": 0.6825
+            }
+          }
+        },
+        {
+          "spec": "8k",
+          "resolution": "8k",
+          "quality": "default",
+          "credits": 220.0,
+          "usd": 0.366667,
+          "cny": 2.2,
+          "vip": {
+            "vip1": {
+              "discount_percent": 3,
+              "credits": 213.4,
+              "usd": 0.3557,
+              "cny": 2.134
+            },
+            "vip2": {
+              "discount_percent": 6,
+              "credits": 206.8,
+              "usd": 0.3447,
+              "cny": 2.068
+            },
+            "vip3": {
+              "discount_percent": 9,
+              "credits": 200.2,
+              "usd": 0.3337,
+              "cny": 2.002
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "audio_models": [
+    {
+      "slug": "seed-audio-1.5",
+      "name": "Seed Audio 1.5",
+      "modality": "audio",
+      "model_url": "https://modelhub.cc/models/seed-audio-1.5?utm_source=pricing_benchmark&utm_medium=github_report&utm_campaign=2027q1",
+      "allow_free_trial": true,
+      "fits_free_starter_credits": true,
+      "max_duration_seconds": 360,
+      "modes": [
+        "omni_dubbing",
+        "tts",
+        "video_translation",
+        "audio_separation"
+      ],
+      "tiers": [
+        {
+          "spec": "audio_separation",
+          "mode": "audio_separation",
+          "credits_per_sec": 0.2,
+          "usd_per_sec": 0.000333,
+          "cny_per_sec": 0.002,
+          "per_minute": {
+            "credits": 12.0,
+            "usd": 0.02,
+            "cny": 0.12,
+            "vip": {
+              "vip1": {
+                "discount_percent": 3,
+                "credits": 11.64,
+                "usd": 0.0194,
+                "cny": 0.1164
+              },
+              "vip2": {
+                "discount_percent": 6,
+                "credits": 11.28,
+                "usd": 0.0188,
+                "cny": 0.1128
+              },
+              "vip3": {
+                "discount_percent": 9,
+                "credits": 10.92,
+                "usd": 0.0182,
+                "cny": 0.1092
+              }
+            }
+          }
+        },
+        {
+          "spec": "omni_dubbing_audio",
+          "mode": "omni_dubbing_audio",
+          "credits_per_sec": 0.5,
+          "usd_per_sec": 0.000833,
+          "cny_per_sec": 0.005,
+          "per_minute": {
+            "credits": 30.0,
+            "usd": 0.05,
+            "cny": 0.3,
+            "vip": {
+              "vip1": {
+                "discount_percent": 3,
+                "credits": 29.1,
+                "usd": 0.0485,
+                "cny": 0.291
+              },
+              "vip2": {
+                "discount_percent": 6,
+                "credits": 28.2,
+                "usd": 0.047,
+                "cny": 0.282
+              },
+              "vip3": {
+                "discount_percent": 9,
+                "credits": 27.3,
+                "usd": 0.0455,
+                "cny": 0.273
+              }
+            }
+          }
+        },
+        {
+          "spec": "tts",
+          "mode": "tts",
+          "credits_per_sec": 0.5,
+          "usd_per_sec": 0.000833,
+          "cny_per_sec": 0.005,
+          "per_minute": {
+            "credits": 30.0,
+            "usd": 0.05,
+            "cny": 0.3,
+            "vip": {
+              "vip1": {
+                "discount_percent": 3,
+                "credits": 29.1,
+                "usd": 0.0485,
+                "cny": 0.291
+              },
+              "vip2": {
+                "discount_percent": 6,
+                "credits": 28.2,
+                "usd": 0.047,
+                "cny": 0.282
+              },
+              "vip3": {
+                "discount_percent": 9,
+                "credits": 27.3,
+                "usd": 0.0455,
+                "cny": 0.273
+              }
+            }
+          }
+        },
+        {
+          "spec": "video_translation",
+          "mode": "video_translation",
+          "credits_per_sec": 2.0,
+          "usd_per_sec": 0.003333,
+          "cny_per_sec": 0.02,
+          "per_minute": {
+            "credits": 120.0,
+            "usd": 0.2,
+            "cny": 1.2,
+            "vip": {
+              "vip1": {
+                "discount_percent": 3,
+                "credits": 116.4,
+                "usd": 0.194,
+                "cny": 1.164
+              },
+              "vip2": {
+                "discount_percent": 6,
+                "credits": 112.8,
+                "usd": 0.188,
+                "cny": 1.128
+              },
+              "vip3": {
+                "discount_percent": 9,
+                "credits": 109.2,
+                "usd": 0.182,
+                "cny": 1.092
+              }
+            }
+          }
+        },
+        {
+          "spec": "omni_dubbing_video",
+          "mode": "omni_dubbing_video",
+          "credits_per_sec": 2.4,
+          "usd_per_sec": 0.004,
+          "cny_per_sec": 0.024,
+          "per_minute": {
+            "credits": 144.0,
+            "usd": 0.24,
+            "cny": 1.44,
+            "vip": {
+              "vip1": {
+                "discount_percent": 3,
+                "credits": 139.68,
+                "usd": 0.2328,
+                "cny": 1.3968
+              },
+              "vip2": {
+                "discount_percent": 6,
+                "credits": 135.36,
+                "usd": 0.2256,
+                "cny": 1.3536
+              },
+              "vip3": {
+                "discount_percent": 9,
+                "credits": 131.04,
+                "usd": 0.2184,
+                "cny": 1.3104
+              }
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "competitors": [
+    {
+      "id": "fal-ai",
+      "name": "fal.ai",
+      "pricing_url": "https://fal.ai/pricing",
+      "comparison_url": "https://modelhub.cc/compare/modelhub-vs-fal-ai?utm_source=pricing_benchmark&utm_medium=github_report&utm_campaign=2027q1",
+      "billing_model": "Pay-per-output / per-second by model endpoint (varies by model, resolution, and audio flag)",
+      "numeric_price_usd_5s": null,
+      "price_display": "Verify live on vendor pricing page",
+      "source_url": "https://fal.ai/pricing",
+      "verified_at": "2026-12-30",
+      "methodology_notes": "Endpoint-level rates vary per model family (e.g., Seedance, Kling, Veo, Wan) and audio/resolution toggles. Check live model cards on fal.ai before budgeting."
+    },
+    {
+      "id": "replicate",
+      "name": "Replicate",
+      "pricing_url": "https://replicate.com/pricing",
+      "comparison_url": "https://modelhub.cc/compare/modelhub-vs-replicate?utm_source=pricing_benchmark&utm_medium=github_report&utm_campaign=2027q1",
+      "billing_model": "Per-second GPU hardware billing or model-specific per-output pricing",
+      "numeric_price_usd_5s": null,
+      "price_display": "Verify live on vendor pricing page",
+      "source_url": "https://replicate.com/pricing",
+      "verified_at": "2026-12-30",
+      "methodology_notes": "Many community models bill by GPU runtime seconds while official partner models bill per output or output second. Verify the target model's pricing tab on Replicate."
+    },
+    {
+      "id": "kie-ai",
+      "name": "Kie.ai",
+      "pricing_url": "https://kie.ai/pricing",
+      "comparison_url": "https://modelhub.cc/compare/modelhub-vs-kie-ai?utm_source=pricing_benchmark&utm_medium=github_report&utm_campaign=2027q1",
+      "billing_model": "Prepaid credit packages with model-specific credit rates",
+      "numeric_price_usd_5s": null,
+      "price_display": "Verify live on vendor pricing page",
+      "source_url": "https://kie.ai/pricing",
+      "verified_at": "2026-12-30",
+      "methodology_notes": "Credit bundle pricing and per-model credit rates are published on Kie.ai's pricing page and model marketplace; check live rates directly."
+    },
+    {
+      "id": "wavespeed-ai",
+      "name": "WaveSpeedAI",
+      "pricing_url": "https://wavespeed.ai/pricing",
+      "comparison_url": null,
+      "billing_model": "Pay-as-you-go per-model / per-second inference billing",
+      "numeric_price_usd_5s": null,
+      "price_display": "Verify live on vendor pricing page",
+      "source_url": "https://wavespeed.ai/pricing",
+      "verified_at": "2026-12-30",
+      "methodology_notes": "Rates depend on the specific video model, resolution, and duration; confirm live quotes on WaveSpeedAI's pricing page."
+    },
+    {
+      "id": "piapi",
+      "name": "PiAPI",
+      "pricing_url": "https://piapi.ai/pricing",
+      "comparison_url": "https://modelhub.cc/compare/modelhub-vs-piapi?utm_source=pricing_benchmark&utm_medium=github_report&utm_campaign=2027q1",
+      "billing_model": "Pay-as-you-go credits or workspace hosting tiers",
+      "numeric_price_usd_5s": null,
+      "price_display": "Verify live on vendor pricing page",
+      "source_url": "https://piapi.ai/pricing",
+      "verified_at": "2026-12-30",
+      "methodology_notes": "Supports pay-as-you-go and host-your-account modes depending on upstream video provider. Verify live pricing on PiAPI."
+    },
+    {
+      "id": "volcengine-ark",
+      "name": "Volcengine Ark (Official Seedance)",
+      "pricing_url": "https://www.volcengine.com/pricing",
+      "comparison_url": "https://modelhub.cc/compare/modelhub-vs-volcengine-ark?utm_source=pricing_benchmark&utm_medium=github_report&utm_campaign=2027q1",
+      "billing_model": "Direct enterprise cloud billing in CNY (token-based / per-generation tiers)",
+      "numeric_price_usd_5s": null,
+      "price_display": "Verify live on vendor pricing page",
+      "source_url": "https://www.volcengine.com/pricing",
+      "verified_at": "2026-12-30",
+      "methodology_notes": "Requires China account verification/billing setup. ModelHub exposes a drop-in Volcengine Ark compatible surface (/volcengine/api/v3) for global developers."
+    }
+  ]
+}

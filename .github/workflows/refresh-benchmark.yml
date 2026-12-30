@@ -1,0 +1,66 @@
+name: Weekly Refresh Live Pricing Benchmark
+
+on:
+  schedule:
+    - cron: "0 2 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  refresh:
+    name: Refresh Live Pricing Snapshot
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Fetch live pricing and regenerate benchmark artifacts
+        run: python3 scripts/fetch_benchmark.py
+
+      - name: Run unit tests to verify updated artifacts & UTM integrity
+        run: python3 -m unittest discover -s tests -v
+
+      - name: Check for benchmark changes
+        id: diff
+        run: |
+          if git diff --quiet data/benchmark.json assets/video-pricing-chart.svg README.md; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Open or update Pull Request
+        if: steps.diff.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          BRANCH="chore/refresh-pricing-benchmark"
+          DATE="$(date -u +%Y-%m-%d)"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -B "$BRANCH"
+          git add data/benchmark.json assets/video-pricing-chart.svg README.md
+          git commit -m "chore(benchmark): refresh live ModelHub pricing snapshot ($DATE)"
+          git push --force origin "$BRANCH"
+
+          EXISTING_PR="$(gh pr list --head "$BRANCH" --base main --state open --json number --jq '.[0].number')"
+          if [ -n "$EXISTING_PR" ]; then
+            echo "Updated existing PR #$EXISTING_PR"
+          else
+            gh pr create \
+              --base main \
+              --head "$BRANCH" \
+              --title "chore(benchmark): refresh live ModelHub pricing snapshot ($DATE)" \
+              --body "Automated weekly refresh from live \`GET https://modelhub.cc/api/pricing\`.\n\nUpdated files:\n- \`data/benchmark.json\`\n- \`assets/video-pricing-chart.svg\`\n- \`README.md\`"
+          fi

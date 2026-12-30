@@ -1,0 +1,197 @@
+{
+  "schema_version": "1.0",
+  "service": "ModelHub",
+  "updated_at": "2026-12-30T00:00:00.000Z",
+  "pricing_page_url": "https://modelhub.cc/pricing",
+  "catalog_endpoint": "https://modelhub.cc/v1/models",
+  "currency": {
+    "credit_unit": "credit",
+    "zh_cn": {
+      "currency": "CNY",
+      "symbol": "¥",
+      "credits_per_unit": 100,
+      "unit_per_credit": 0.01,
+      "note": "100 credits = ¥1 CNY (prepaid packages via Alipay, no auto-renewal)"
+    },
+    "international": {
+      "currency": "USD",
+      "symbol": "$",
+      "credits_per_unit": 600,
+      "unit_per_credit": 0.001667,
+      "tax_exclusive": true,
+      "note": "1 USD = 600 credits (tax-exclusive one-time prepaid packages)"
+    }
+  },
+  "free_starter_credits": {
+    "credits": 100,
+    "cny_equivalent": 1,
+    "usd_equivalent": 0.1667,
+    "never_expires": true,
+    "note": "New accounts receive 100 free starter credits on registration; credits never expire and failed or moderation-blocked jobs are 100% automatically refunded."
+  },
+  "monthly_tiered_discounts": {
+    "period": "calendar_month",
+    "timezone": "Asia/Shanghai",
+    "applies_to": ["video", "image", "audio"],
+    "tiers": [
+      {"id": "normal", "name": "Normal", "min_monthly_credits": 0, "max_monthly_credits": 99999, "discount_rate": 0, "discount_percent": 0},
+      {"id": "vip1", "name": "VIP1", "min_monthly_credits": 100000, "max_monthly_credits": 999999, "discount_rate": 0.03, "discount_percent": 3},
+      {"id": "vip2", "name": "VIP2", "min_monthly_credits": 1000000, "max_monthly_credits": 9999999, "discount_rate": 0.06, "discount_percent": 6},
+      {"id": "vip3", "name": "VIP3", "min_monthly_credits": 10000000, "max_monthly_credits": null, "discount_rate": 0.09, "discount_percent": 9}
+    ]
+  },
+  "counts": {"total": 7, "video": 4, "image": 2, "audio": 1},
+  "models": [
+    {
+      "slug": "seedance-2.6-flash",
+      "name": "Seedance 2.6 Flash",
+      "modality": "video",
+      "unit": "second",
+      "model_url": "https://modelhub.cc/models/seedance-2.6-flash",
+      "allow_free_trial": true,
+      "pricing": {
+        "kind": "per_second",
+        "unit": "second",
+        "tiers": [
+          {"spec": "480p", "resolution": "480p", "credits_min": 12, "credits_max": 12, "cny_min": 0.12, "cny_max": 0.12, "usd_min": 0.02, "usd_max": 0.02},
+          {"spec": "720p", "resolution": "720p", "credits_min": 18, "credits_max": 18, "cny_min": 0.18, "cny_max": 0.18, "usd_min": 0.03, "usd_max": 0.03},
+          {"spec": "1080p", "resolution": "1080p", "credits_min": 47, "credits_max": 47, "cny_min": 0.47, "cny_max": 0.47, "usd_min": 0.078333, "usd_max": 0.078333}
+        ]
+      },
+      "specs": {
+        "resolutions": ["480p", "720p", "1080p"],
+        "min_duration": 4,
+        "max_duration": 30,
+        "ratios": ["16:9", "9:16", "1:1"],
+        "modes": ["first_last_frames", "omni_reference"],
+        "supports_generate_audio": true
+      }
+    },
+    {
+      "slug": "happywan",
+      "name": "HappyWan",
+      "modality": "video",
+      "unit": "second",
+      "model_url": "https://modelhub.cc/models/happywan",
+      "allow_free_trial": true,
+      "pricing": {
+        "kind": "per_second",
+        "unit": "second",
+        "tiers": [
+          {"spec": "480p", "resolution": "480p", "credits_min": 18, "credits_max": 18, "cny_min": 0.18, "cny_max": 0.18, "usd_min": 0.03, "usd_max": 0.03},
+          {"spec": "720p", "resolution": "720p", "credits_min": 28, "credits_max": 28, "cny_min": 0.28, "cny_max": 0.28, "usd_min": 0.046667, "usd_max": 0.046667},
+          {"spec": "1080p", "resolution": "1080p", "credits_min": 65, "credits_max": 65, "cny_min": 0.65, "cny_max": 0.65, "usd_min": 0.108333, "usd_max": 0.108333}
+        ]
+      },
+      "specs": {
+        "resolutions": ["480p", "720p", "1080p"],
+        "min_duration": 4,
+        "max_duration": 45,
+        "ratios": ["16:9", "9:16"],
+        "modes": ["first_last_frames", "omni_reference"],
+        "supports_generate_audio": true
+      }
+    },
+    {
+      "slug": "kling-4.5-preview",
+      "name": "Kling 4.5 Preview",
+      "modality": "video",
+      "unit": "second",
+      "model_url": "https://modelhub.cc/models/kling-4.5-preview",
+      "allow_free_trial": true,
+      "pricing": {
+        "kind": "per_second",
+        "unit": "second",
+        "tiers": [
+          {"spec": "480p", "resolution": "480p", "credits_min": 28, "credits_max": 28, "cny_min": 0.28, "cny_max": 0.28, "usd_min": 0.046667, "usd_max": 0.046667},
+          {"spec": "1080p", "resolution": "1080p", "credits_min": 80, "credits_max": 80, "cny_min": 0.8, "cny_max": 0.8, "usd_min": 0.133333, "usd_max": 0.133333}
+        ]
+      },
+      "specs": {
+        "resolutions": ["480p", "1080p"],
+        "min_duration": 4,
+        "max_duration": 45,
+        "ratios": ["16:9", "9:16"],
+        "modes": ["first_last_frames"],
+        "supports_generate_audio": true
+      }
+    },
+    {
+      "slug": "seedance-2.6",
+      "name": "Seedance 2.6",
+      "modality": "video",
+      "unit": "second",
+      "model_url": "https://modelhub.cc/models/seedance-2.6",
+      "allow_free_trial": false,
+      "pricing": {
+        "kind": "per_second",
+        "unit": "second",
+        "tiers": [
+          {"spec": "720p", "resolution": "720p", "credits_min": 39, "credits_max": 39, "cny_min": 0.39, "cny_max": 0.39, "usd_min": 0.065, "usd_max": 0.065},
+          {"spec": "1080p", "resolution": "1080p", "credits_min": 165, "credits_max": 165, "cny_min": 1.65, "cny_max": 1.65, "usd_min": 0.275, "usd_max": 0.275},
+          {"spec": "4k", "resolution": "4k", "credits_min": 235, "credits_max": 235, "cny_min": 2.35, "cny_max": 2.35, "usd_min": 0.391667, "usd_max": 0.391667}
+        ]
+      },
+      "specs": {
+        "resolutions": ["720p", "1080p", "4k"],
+        "min_duration": 4,
+        "max_duration": 30,
+        "ratios": ["16:9", "9:16"],
+        "modes": ["first_last_frames", "omni_reference"],
+        "supports_generate_audio": true
+      }
+    },
+    {
+      "slug": "gpt-image-2",
+      "name": "GPT Image 2",
+      "modality": "image",
+      "unit": "image",
+      "model_url": "https://modelhub.cc/models/gpt-image-2",
+      "allow_free_trial": true,
+      "pricing": {
+        "kind": "per_image",
+        "unit": "image",
+        "tiers": [
+          {"spec": "1k/low", "resolution": "1k", "quality": "low", "credits": 5, "cny": 0.05, "usd": 0.008333},
+          {"spec": "4k/high", "resolution": "4k", "quality": "high", "credits": 30, "cny": 0.3, "usd": 0.05}
+        ]
+      },
+      "specs": {"resolutions": ["1k", "4k"], "qualities": ["low", "high"]}
+    },
+    {
+      "slug": "seedream-5.5",
+      "name": "Seedream 5.5",
+      "modality": "image",
+      "unit": "image",
+      "model_url": "https://modelhub.cc/models/seedream-5.5",
+      "allow_free_trial": true,
+      "pricing": {
+        "kind": "per_image",
+        "unit": "image",
+        "tiers": [
+          {"spec": "1.5k", "resolution": "1.5k", "quality": "default", "credits": 9, "cny": 0.09, "usd": 0.015},
+          {"spec": "3k", "resolution": "3k", "quality": "default", "credits": 30, "cny": 0.3, "usd": 0.05}
+        ]
+      },
+      "specs": {"resolutions": ["1.5k", "3k"], "qualities": []}
+    },
+    {
+      "slug": "seed-audio-1.5",
+      "name": "Seed Audio 1.5",
+      "modality": "audio",
+      "unit": "second",
+      "model_url": "https://modelhub.cc/models/seed-audio-1.5",
+      "allow_free_trial": true,
+      "pricing": {
+        "kind": "per_second_by_mode",
+        "unit": "second",
+        "tiers": [
+          {"spec": "audio_separation", "mode": "audio_separation", "credits": 0.2, "cny": 0.002, "usd": 0.000333},
+          {"spec": "tts", "mode": "tts", "credits": 0.5, "cny": 0.005, "usd": 0.000833},
+          {"spec": "omni_dubbing_video", "mode": "omni_dubbing_video", "credits": 2.4, "cny": 0.024, "usd": 0.004}
+        ]
+      },
+      "specs": {"modes": ["audio_separation", "tts", "omni_dubbing"], "max_duration_seconds": 360}
+    }
+  ]
+}

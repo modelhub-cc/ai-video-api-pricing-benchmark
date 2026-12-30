@@ -1,0 +1,38 @@
+{
+  "project": "aurora-desk-lamp-launch-teaser",
+  "description": "3-shot commercial product demo storyboard combining Seedance 2.6 Flash, HappyWan, and Kling 4.5 Preview on ModelHub.",
+  "shots": [
+    {
+      "id": "shot-01-hero-reveal",
+      "title": "Hero Desk Lamp Reveal",
+      "model": "seedance-2.6-flash",
+      "resolution": "480p",
+      "duration": 4,
+      "ratio": "16:9",
+      "functionMode": "omni_reference",
+      "generate_audio": true,
+      "prompt": "Slow macro dolly-in on a brushed-aluminum minimalist smart desk lamp resting on a warm walnut desk, soft morning sunlight drifting across the anodized metal curve, shallow depth of field, subtle ambient room tone."
+    },
+    {
+      "id": "shot-02-ambient-glow",
+      "title": "Warm-to-Cool Lighting Sweep",
+      "model": "happywan",
+      "resolution": "480p",
+      "duration": 4,
+      "ratio": "16:9",
+      "generate_audio": true,
+      "prompt": "Smooth arc camera move around an architectural studio workspace at dusk as the desk lamp smoothly shifts from 2700K amber warmth to crisp 5000K daylight, illuminating a sketchbook and mechanical keyboard, clean commercial product lighting."
+    },
+    {
+      "id": "shot-03-studio-outro",
+      "title": "Minimalist Studio Outro",
+      "model": "kling-4.5-preview",
+      "resolution": "480p",
+      "duration": 5,
+      "ratio": "16:9",
+      "functionMode": "first_last_frames",
+      "generate_audio": false,
+      "prompt": "Calm locked-off wide studio shot gently pulling back from the illuminated desk lamp centered in clean negative space, soft architectural shadows, refined industrial design commercial finale."
+    }
+  ]
+}
