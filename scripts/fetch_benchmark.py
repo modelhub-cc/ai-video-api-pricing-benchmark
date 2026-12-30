@@ -22,11 +22,12 @@ import urllib.request
 from datetime import datetime, timezone
 from decimal import Decimal, ROUND_HALF_UP
 from pathlib import Path
-from typing import Any, Dict, List, Optional, Tuple
+from typing import Any, Dict, List, Optional, Sequence, Tuple
 from xml.sax.saxutils import escape as xml_escape
 
 DEFAULT_PRICING_API_URL = "https://modelhub.cc/api/pricing"
 DEFAULT_MODELS_API_URL = "https://modelhub.cc/v1/models"
+DEFAULT_CHART_EXCLUDED_PREFIXES: Tuple[str, ...] = ("kling",)
 BENCHMARK_UTM = (
     "utm_source=pricing_benchmark"
     "&utm_medium=github_report"
@@ -596,15 +597,46 @@ def build_benchmark(
     }
 
 
-def generate_video_svg(benchmark: Dict[str, Any]) -> str:
-    """Render a crisp, self-contained SVG bar chart of 5-second video costs (USD)."""
-    video_models: List[Dict[str, Any]] = list(benchmark.get("video_models") or [])
+def _parse_prefix_list(raw: Optional[str]) -> Tuple[str, ...]:
+    """Parse a comma-separated list of model slug/name prefixes."""
+    if not raw:
+        return ()
+    return tuple(part.strip().lower() for part in raw.split(",") if part.strip())
+
+
+def _is_chart_excluded(model: Dict[str, Any], exclude_prefixes: Sequence[str]) -> bool:
+    """Return True if a model matches any excluded slug/name prefix for SVG rendering."""
+    if not exclude_prefixes:
+        return False
+    slug = str(model.get("slug") or "").strip().lower()
+    name = str(model.get("name") or "").strip().lower()
+    for prefix in exclude_prefixes:
+        p = prefix.strip().lower()
+        if p and (slug.startswith(p) or name.startswith(p)):
+            return True
+    return False
+
+
+def generate_video_svg(
+    benchmark: Dict[str, Any],
+    exclude_prefixes: Sequence[str] = DEFAULT_CHART_EXCLUDED_PREFIXES,
+) -> str:
+    """Render a crisp, self-contained SVG bar chart of 5-second video costs (USD).
+
+    By default excludes ``kling-*`` models from the public SVG chart so the asset
+    can be attached directly to social threads; ``data/benchmark.json`` always
+    retains the full live catalog from ``GET /api/pricing``.
+    """
+    video_models: List[Dict[str, Any]] = [
+        vm
+        for vm in (benchmark.get("video_models") or [])
+        if not _is_chart_excluded(vm, exclude_prefixes)
+    ]
     series_defs = [
         ("480p", "480p Draft", "#0ea5e9"),
         ("720p", "720p HD", "#4f46e5"),
         ("1080p", "1080p Full HD", "#0f766e"),
     ]
-    series_keys = [s[0] for s in series_defs]
 
     rows: List[Tuple[Dict[str, Any], List[Tuple[str, str, float, float]]]] = []
     max_usd = 0.0
@@ -653,8 +685,7 @@ def generate_video_svg(benchmark: Dict[str, Any]) -> str:
 
     font_family = "-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif"
     source_date = (benchmark.get("source_updated_at") or benchmark.get("generated_at") or "")[:10]
-    counts = benchmark.get("counts") or {}
-    video_count = counts.get("video", len(video_models))
+    video_count = len(rows)
 
     lines: List[str] = [
         f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}" role="img" aria-label="ModelHub Live 5-Second AI Video API Pricing Benchmark">',
@@ -993,6 +1024,15 @@ def parse_args(argv: Optional[List[str]] = None) -> argparse.Namespace:
         help="Skip updating README.md markers.",
     )
     parser.add_argument(
+        "--chart-exclude-prefixes",
+        default=",".join(DEFAULT_CHART_EXCLUDED_PREFIXES),
+        help=(
+            "Comma-separated model slug/name prefixes excluded from the SVG chart "
+            "(default: 'kling' for social-media publishing compliance; pass '' to include all models). "
+            "Does not affect data/benchmark.json."
+        ),
+    )
+    parser.add_argument(
         "--generated-at",
         default=None,
         help="Optional ISO-8601 timestamp override for generated_at (defaults to source updated_at for determinism).",
@@ -1017,7 +1057,10 @@ def main(argv: Optional[List[str]] = None) -> int:
         encoding="utf-8",
     )
 
-    svg = generate_video_svg(benchmark)
+    svg = generate_video_svg(
+        benchmark,
+        exclude_prefixes=_parse_prefix_list(args.chart_exclude_prefixes),
+    )
     args.output_svg.parent.mkdir(parents=True, exist_ok=True)
     args.output_svg.write_text(svg, encoding="utf-8")
 
