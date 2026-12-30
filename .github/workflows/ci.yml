@@ -1,0 +1,51 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    name: Test (Python ${{ matrix.python-version }})
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.9", "3.12"]
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python ${{ matrix.python-version }}
+        uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+
+      - name: Run unittest suite
+        run: python -m unittest discover -s tests -v
+
+      - name: Verify deterministic benchmark regeneration from fixture
+        run: |
+          python scripts/fetch_benchmark.py \
+            --input tests/fixtures/sample_pricing.json \
+            --output-json /tmp/ci-benchmark.json \
+            --output-svg /tmp/ci-chart.svg \
+            --no-readme
+          python -c "import json, xml.etree.ElementTree as ET; d = json.load(open('/tmp/ci-benchmark.json')); assert d['counts']['total'] > 0; ET.parse('/tmp/ci-chart.svg'); print('Fixture regeneration OK:', d['counts'])"
+
+      - name: Verify starter pipeline unauthenticated fallback
+        run: |
+          env -u MODELHUB_API_KEY python starters/claude-code-video-pipeline/pipeline.py \
+            --pricing-file tests/fixtures/sample_pricing.json \
+            --estimate --json > /tmp/ci-estimate.json
+          python -c "import json; d = json.load(open('/tmp/ci-estimate.json')); assert d['estimate']['total_credits'] > 0; assert 'utm_source=workflow_starter' in d['estimate']['quick_start_url']; print('Starter estimate OK:', d['estimate']['total_credits'], 'credits')"
+
+      - name: Verify committed benchmark artifacts are valid
+        run: |
+          python -c "import json, xml.etree.ElementTree as ET; d = json.load(open('data/benchmark.json')); assert d['counts']['video'] > 0 and d['counts']['image'] > 0; ET.parse('assets/video-pricing-chart.svg'); print('Committed artifacts OK:', d['counts'])"

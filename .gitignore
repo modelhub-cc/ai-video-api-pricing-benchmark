@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+.pytest_cache/
+.mypy_cache/
+
+# Local secrets & runtime outputs
+.env
+.env.*
+starters/claude-code-video-pipeline/output/
+output/
+
+# Editor / OS
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

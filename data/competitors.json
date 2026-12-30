@@ -1,0 +1,79 @@
+{
+  "schema_version": "1.0",
+  "policy": "Zero fabricated competitor pricing. Numeric prices remain null unless directly verified from an official public pricing page or unauthenticated API with source_url and verified_at.",
+  "verified_at": "2026-12-30",
+  "providers": [
+    {
+      "id": "fal-ai",
+      "name": "fal.ai",
+      "pricing_url": "https://fal.ai/pricing",
+      "comparison_path": "/compare/modelhub-vs-fal-ai",
+      "billing_model": "Pay-per-output / per-second by model endpoint (varies by model, resolution, and audio flag)",
+      "numeric_price_usd_5s": null,
+      "price_display": "Verify live on vendor pricing page",
+      "source_url": "https://fal.ai/pricing",
+      "verified_at": "2026-12-30",
+      "methodology_notes": "Endpoint-level rates vary per model family (e.g., Seedance, Kling, Veo, Wan) and audio/resolution toggles. Check live model cards on fal.ai before budgeting."
+    },
+    {
+      "id": "replicate",
+      "name": "Replicate",
+      "pricing_url": "https://replicate.com/pricing",
+      "comparison_path": "/compare/modelhub-vs-replicate",
+      "billing_model": "Per-second GPU hardware billing or model-specific per-output pricing",
+      "numeric_price_usd_5s": null,
+      "price_display": "Verify live on vendor pricing page",
+      "source_url": "https://replicate.com/pricing",
+      "verified_at": "2026-12-30",
+      "methodology_notes": "Many community models bill by GPU runtime seconds while official partner models bill per output or output second. Verify the target model's pricing tab on Replicate."
+    },
+    {
+      "id": "kie-ai",
+      "name": "Kie.ai",
+      "pricing_url": "https://kie.ai/pricing",
+      "comparison_path": "/compare/modelhub-vs-kie-ai",
+      "billing_model": "Prepaid credit packages with model-specific credit rates",
+      "numeric_price_usd_5s": null,
+      "price_display": "Verify live on vendor pricing page",
+      "source_url": "https://kie.ai/pricing",
+      "verified_at": "2026-12-30",
+      "methodology_notes": "Credit bundle pricing and per-model credit rates are published on Kie.ai's pricing page and model marketplace; check live rates directly."
+    },
+    {
+      "id": "wavespeed-ai",
+      "name": "WaveSpeedAI",
+      "pricing_url": "https://wavespeed.ai/pricing",
+      "comparison_path": null,
+      "billing_model": "Pay-as-you-go per-model / per-second inference billing",
+      "numeric_price_usd_5s": null,
+      "price_display": "Verify live on vendor pricing page",
+      "source_url": "https://wavespeed.ai/pricing",
+      "verified_at": "2026-12-30",
+      "methodology_notes": "Rates depend on the specific video model, resolution, and duration; confirm live quotes on WaveSpeedAI's pricing page."
+    },
+    {
+      "id": "piapi",
+      "name": "PiAPI",
+      "pricing_url": "https://piapi.ai/pricing",
+      "comparison_path": "/compare/modelhub-vs-piapi",
+      "billing_model": "Pay-as-you-go credits or workspace hosting tiers",
+      "numeric_price_usd_5s": null,
+      "price_display": "Verify live on vendor pricing page",
+      "source_url": "https://piapi.ai/pricing",
+      "verified_at": "2026-12-30",
+      "methodology_notes": "Supports pay-as-you-go and host-your-account modes depending on upstream video provider. Verify live pricing on PiAPI."
+    },
+    {
+      "id": "volcengine-ark",
+      "name": "Volcengine Ark (Official Seedance)",
+      "pricing_url": "https://www.volcengine.com/pricing",
+      "comparison_path": "/compare/modelhub-vs-volcengine-ark",
+      "billing_model": "Direct enterprise cloud billing in CNY (token-based / per-generation tiers)",
+      "numeric_price_usd_5s": null,
+      "price_display": "Verify live on vendor pricing page",
+      "source_url": "https://www.volcengine.com/pricing",
+      "verified_at": "2026-12-30",
+      "methodology_notes": "Requires China account verification/billing setup. ModelHub exposes a drop-in Volcengine Ark compatible surface (/volcengine/api/v3) for global developers."
+    }
+  ]
+}
